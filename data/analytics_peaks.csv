@@ -1,0 +1,8 @@
+metric,status,baseline_mean,baseline_std,inception_date,peak_date,peak_value,viral_peak_date,viral_peak_value,current_value,current_date,pct_decline_from_peak,pct_decline_from_viral_peak,weeks_since_peak,weeks_since_viral_peak,trend_direction
+gtrends:Chili's,signal,51.22,11.19,2024-05-12,2021-05-02,63.92,2024-05-26,54.0,42.0,2026-04-12,-34.29,-22.22,258,98,flat
+gtrends:Triple Dipper,signal,0.0,1.0,2024-05-05,2024-11-17,8.0,2024-11-17,8.0,4.0,2026-04-12,-50.0,-50.0,73,73,falling
+gtrends:mozzarella sticks Chili's,signal,0.0,1.0,,2024-11-17,1.0,2024-11-17,1.0,0.0,2026-04-12,-100.0,-100.0,73,73,flat
+reddit:monthly_posts,signal,26.78,12.58,2023-01-15,2025-10-15,209.0,2025-10-15,209.0,90.0,2026-04-15,-56.94,-56.94,26,26,falling
+youtube:month_uploads,signal,5.89,3.19,2023-01-15,2024-12-15,67.0,2024-12-15,67.0,25.0,2026-04-15,-62.69,-62.69,69,69,falling
+youtube:month_views,signal,722392.47,2094258.28,2024-06-15,2025-06-15,28117220.0,2025-06-15,28117220.0,4243475.0,2026-04-15,-84.91,-84.91,43,43,falling
+stock:eat_close,signal,41.11,15.15,2024-05-19,2025-07-06,182.77,2025-07-06,182.77,158.14,2026-04-19,-13.48,-13.48,41,41,rising

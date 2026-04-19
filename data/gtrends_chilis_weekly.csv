@@ -1,0 +1,1646 @@
+date,term,value,batch
+2019-12-29,Chili's,50.6,chilis
+2020-01-05,Chili's,42.61,chilis
+2020-01-12,Chili's,43.95,chilis
+2020-01-19,Chili's,43.95,chilis
+2020-01-26,Chili's,38.62,chilis
+2020-02-02,Chili's,41.28,chilis
+2020-02-09,Chili's,45.28,chilis
+2020-02-16,Chili's,46.61,chilis
+2020-02-23,Chili's,46.61,chilis
+2020-03-01,Chili's,45.28,chilis
+2020-03-08,Chili's,38.62,chilis
+2020-03-15,Chili's,27.97,chilis
+2020-03-22,Chili's,27.97,chilis
+2020-03-29,Chili's,26.63,chilis
+2020-04-05,Chili's,27.97,chilis
+2020-04-12,Chili's,35.96,chilis
+2020-04-19,Chili's,39.95,chilis
+2020-04-26,Chili's,51.94,chilis
+2020-05-03,Chili's,70.58,chilis
+2020-05-10,Chili's,79.9,chilis
+2020-05-17,Chili's,62.59,chilis
+2020-05-24,Chili's,66.58,chilis
+2020-05-31,Chili's,66.58,chilis
+2020-06-07,Chili's,65.25,chilis
+2020-06-14,Chili's,62.59,chilis
+2020-06-21,Chili's,67.92,chilis
+2020-06-28,Chili's,63.92,chilis
+2020-07-05,Chili's,59.93,chilis
+2020-07-12,Chili's,59.93,chilis
+2020-07-19,Chili's,55.93,chilis
+2020-07-26,Chili's,55.93,chilis
+2020-08-02,Chili's,53.27,chilis
+2020-08-09,Chili's,53.27,chilis
+2020-08-16,Chili's,50.6,chilis
+2020-08-23,Chili's,50.6,chilis
+2020-08-30,Chili's,53.27,chilis
+2020-09-06,Chili's,55.93,chilis
+2020-09-13,Chili's,51.94,chilis
+2020-09-20,Chili's,51.94,chilis
+2020-09-27,Chili's,58.59,chilis
+2020-10-04,Chili's,58.59,chilis
+2020-10-11,Chili's,58.59,chilis
+2020-10-18,Chili's,58.59,chilis
+2020-10-25,Chili's,55.93,chilis
+2020-11-01,Chili's,39.95,chilis
+2020-11-08,Chili's,55.93,chilis
+2020-11-15,Chili's,45.28,chilis
+2020-11-22,Chili's,41.28,chilis
+2020-11-29,Chili's,41.28,chilis
+2020-12-06,Chili's,45.28,chilis
+2020-12-13,Chili's,45.28,chilis
+2020-12-20,Chili's,46.61,chilis
+2020-12-27,Chili's,54.6,chilis
+2021-01-03,Chili's,55.93,chilis
+2021-01-10,Chili's,61.26,chilis
+2021-01-17,Chili's,58.59,chilis
+2021-01-24,Chili's,58.59,chilis
+2021-01-31,Chili's,58.59,chilis
+2021-02-07,Chili's,53.27,chilis
+2021-02-14,Chili's,65.25,chilis
+2021-02-21,Chili's,61.26,chilis
+2021-02-28,Chili's,61.26,chilis
+2021-03-07,Chili's,59.93,chilis
+2021-03-14,Chili's,67.92,chilis
+2021-03-21,Chili's,66.58,chilis
+2021-03-28,Chili's,62.59,chilis
+2021-04-04,Chili's,58.59,chilis
+2021-04-11,Chili's,133.17,chilis
+2021-04-18,Chili's,69.25,chilis
+2021-04-25,Chili's,63.92,chilis
+2021-05-02,Chili's,63.92,chilis
+2021-05-09,Chili's,63.92,chilis
+2021-05-16,Chili's,57.26,chilis
+2021-05-23,Chili's,59.93,chilis
+2021-05-30,Chili's,59.93,chilis
+2021-06-06,Chili's,59.93,chilis
+2021-06-13,Chili's,58.59,chilis
+2021-06-20,Chili's,61.26,chilis
+2021-06-27,Chili's,55.93,chilis
+2021-07-04,Chili's,55.93,chilis
+2021-07-11,Chili's,55.93,chilis
+2021-07-18,Chili's,54.6,chilis
+2021-07-25,Chili's,55.93,chilis
+2021-08-01,Chili's,50.6,chilis
+2021-08-08,Chili's,53.27,chilis
+2021-08-15,Chili's,51.94,chilis
+2021-08-22,Chili's,51.94,chilis
+2021-08-29,Chili's,43.95,chilis
+2021-09-05,Chili's,47.94,chilis
+2021-09-12,Chili's,43.95,chilis
+2021-09-19,Chili's,42.61,chilis
+2021-09-26,Chili's,41.28,chilis
+2021-10-03,Chili's,42.61,chilis
+2021-10-10,Chili's,42.61,chilis
+2021-10-17,Chili's,39.95,chilis
+2021-10-24,Chili's,41.28,chilis
+2021-10-31,Chili's,39.95,chilis
+2021-11-07,Chili's,49.27,chilis
+2021-11-14,Chili's,39.95,chilis
+2021-11-21,Chili's,34.62,chilis
+2021-11-28,Chili's,35.96,chilis
+2021-12-05,Chili's,39.95,chilis
+2021-12-12,Chili's,42.61,chilis
+2021-12-19,Chili's,45.28,chilis
+2021-12-26,Chili's,51.0,chilis
+2022-01-02,Chili's,46.0,chilis
+2022-01-09,Chili's,45.0,chilis
+2022-01-16,Chili's,42.0,chilis
+2022-01-23,Chili's,41.0,chilis
+2022-01-30,Chili's,42.0,chilis
+2022-02-06,Chili's,49.0,chilis
+2022-02-13,Chili's,53.0,chilis
+2022-02-20,Chili's,58.0,chilis
+2022-02-27,Chili's,49.0,chilis
+2022-03-06,Chili's,49.0,chilis
+2022-03-13,Chili's,53.0,chilis
+2022-03-20,Chili's,51.0,chilis
+2022-03-27,Chili's,48.0,chilis
+2022-04-03,Chili's,48.0,chilis
+2022-04-10,Chili's,47.0,chilis
+2022-04-17,Chili's,49.0,chilis
+2022-04-24,Chili's,49.0,chilis
+2022-05-01,Chili's,51.0,chilis
+2022-05-08,Chili's,53.0,chilis
+2022-05-15,Chili's,48.0,chilis
+2022-05-22,Chili's,50.0,chilis
+2022-05-29,Chili's,49.0,chilis
+2022-06-05,Chili's,57.0,chilis
+2022-06-12,Chili's,50.0,chilis
+2022-06-19,Chili's,53.0,chilis
+2022-06-26,Chili's,52.0,chilis
+2022-07-03,Chili's,52.0,chilis
+2022-07-10,Chili's,55.0,chilis
+2022-07-17,Chili's,52.0,chilis
+2022-07-24,Chili's,52.0,chilis
+2022-07-31,Chili's,51.0,chilis
+2022-08-07,Chili's,48.0,chilis
+2022-08-14,Chili's,49.0,chilis
+2022-08-21,Chili's,50.0,chilis
+2022-08-28,Chili's,46.0,chilis
+2022-09-04,Chili's,49.0,chilis
+2022-09-11,Chili's,45.0,chilis
+2022-09-18,Chili's,42.0,chilis
+2022-09-25,Chili's,45.0,chilis
+2022-10-02,Chili's,46.0,chilis
+2022-10-09,Chili's,46.0,chilis
+2022-10-16,Chili's,45.0,chilis
+2022-10-23,Chili's,47.0,chilis
+2022-10-30,Chili's,45.0,chilis
+2022-11-06,Chili's,54.0,chilis
+2022-11-13,Chili's,42.0,chilis
+2022-11-20,Chili's,37.0,chilis
+2022-11-27,Chili's,37.0,chilis
+2022-12-04,Chili's,41.0,chilis
+2022-12-11,Chili's,44.0,chilis
+2022-12-18,Chili's,49.0,chilis
+2022-12-25,Chili's,53.0,chilis
+2023-01-01,Chili's,50.0,chilis
+2023-01-08,Chili's,45.0,chilis
+2023-01-15,Chili's,50.0,chilis
+2023-01-22,Chili's,45.0,chilis
+2023-01-29,Chili's,45.0,chilis
+2023-02-05,Chili's,47.0,chilis
+2023-02-12,Chili's,51.0,chilis
+2023-02-19,Chili's,52.0,chilis
+2023-02-26,Chili's,53.0,chilis
+2023-03-05,Chili's,56.0,chilis
+2023-03-12,Chili's,56.0,chilis
+2023-03-19,Chili's,54.0,chilis
+2023-03-26,Chili's,52.0,chilis
+2023-04-02,Chili's,47.0,chilis
+2023-04-09,Chili's,45.0,chilis
+2023-04-16,Chili's,45.0,chilis
+2023-04-23,Chili's,43.0,chilis
+2023-04-30,Chili's,46.0,chilis
+2023-05-07,Chili's,43.0,chilis
+2023-05-14,Chili's,46.0,chilis
+2023-05-21,Chili's,45.0,chilis
+2023-05-28,Chili's,46.0,chilis
+2023-06-04,Chili's,47.0,chilis
+2023-06-11,Chili's,47.0,chilis
+2023-06-18,Chili's,47.0,chilis
+2023-06-25,Chili's,45.0,chilis
+2023-07-02,Chili's,47.0,chilis
+2023-07-09,Chili's,46.0,chilis
+2023-07-16,Chili's,45.0,chilis
+2023-07-23,Chili's,44.0,chilis
+2023-07-30,Chili's,45.0,chilis
+2023-08-06,Chili's,42.0,chilis
+2023-08-13,Chili's,41.0,chilis
+2023-08-20,Chili's,34.0,chilis
+2023-08-27,Chili's,35.0,chilis
+2023-09-03,Chili's,34.0,chilis
+2023-09-10,Chili's,35.0,chilis
+2023-09-17,Chili's,36.0,chilis
+2023-09-24,Chili's,41.0,chilis
+2023-10-01,Chili's,41.0,chilis
+2023-10-08,Chili's,46.0,chilis
+2023-10-15,Chili's,44.0,chilis
+2023-10-22,Chili's,44.0,chilis
+2023-10-29,Chili's,44.0,chilis
+2023-11-05,Chili's,53.0,chilis
+2023-11-12,Chili's,42.0,chilis
+2023-11-19,Chili's,35.0,chilis
+2023-11-26,Chili's,37.0,chilis
+2023-12-03,Chili's,40.0,chilis
+2023-12-10,Chili's,36.0,chilis
+2023-12-17,Chili's,38.0,chilis
+2023-12-24,Chili's,41.0,chilis
+2023-12-31,Chili's,43.0,chilis
+2024-01-07,Chili's,37.0,chilis
+2024-01-14,Chili's,40.0,chilis
+2024-01-21,Chili's,39.0,chilis
+2024-01-28,Chili's,37.0,chilis
+2024-02-04,Chili's,36.0,chilis
+2024-02-11,Chili's,41.0,chilis
+2024-02-18,Chili's,42.0,chilis
+2024-02-25,Chili's,41.0,chilis
+2024-03-03,Chili's,41.0,chilis
+2024-03-10,Chili's,46.0,chilis
+2024-03-17,Chili's,41.0,chilis
+2024-03-24,Chili's,41.0,chilis
+2024-03-31,Chili's,40.0,chilis
+2024-04-07,Chili's,36.0,chilis
+2024-04-14,Chili's,37.0,chilis
+2024-04-21,Chili's,40.0,chilis
+2024-04-28,Chili's,49.0,chilis
+2024-05-05,Chili's,64.0,chilis
+2024-05-12,Chili's,100.0,chilis
+2024-05-19,Chili's,71.0,chilis
+2024-05-26,Chili's,54.0,chilis
+2024-06-02,Chili's,50.0,chilis
+2024-06-09,Chili's,42.0,chilis
+2024-06-16,Chili's,47.0,chilis
+2024-06-23,Chili's,43.0,chilis
+2024-06-30,Chili's,45.0,chilis
+2024-07-07,Chili's,45.0,chilis
+2024-07-14,Chili's,47.0,chilis
+2024-07-21,Chili's,46.0,chilis
+2024-07-28,Chili's,47.0,chilis
+2024-08-04,Chili's,46.0,chilis
+2024-08-11,Chili's,53.0,chilis
+2024-08-18,Chili's,51.0,chilis
+2024-08-25,Chili's,42.0,chilis
+2024-09-01,Chili's,45.0,chilis
+2024-09-08,Chili's,41.0,chilis
+2024-09-15,Chili's,47.0,chilis
+2024-09-22,Chili's,50.0,chilis
+2024-09-29,Chili's,55.0,chilis
+2024-10-06,Chili's,61.0,chilis
+2024-10-13,Chili's,58.0,chilis
+2024-10-20,Chili's,59.0,chilis
+2024-10-27,Chili's,60.0,chilis
+2024-11-03,Chili's,56.0,chilis
+2024-11-10,Chili's,75.0,chilis
+2024-11-17,Chili's,55.0,chilis
+2024-11-24,Chili's,52.0,chilis
+2024-12-01,Chili's,45.0,chilis
+2024-12-08,Chili's,48.0,chilis
+2024-12-15,Chili's,54.0,chilis
+2024-12-22,Chili's,60.0,chilis
+2024-12-29,Chili's,66.0,chilis
+2025-01-05,Chili's,54.0,chilis
+2025-01-12,Chili's,52.0,chilis
+2025-01-19,Chili's,55.0,chilis
+2025-01-26,Chili's,61.0,chilis
+2025-02-02,Chili's,55.0,chilis
+2025-02-09,Chili's,50.0,chilis
+2025-02-16,Chili's,57.0,chilis
+2025-02-23,Chili's,54.0,chilis
+2025-03-02,Chili's,56.0,chilis
+2025-03-09,Chili's,58.0,chilis
+2025-03-16,Chili's,55.0,chilis
+2025-03-23,Chili's,54.0,chilis
+2025-03-30,Chili's,53.0,chilis
+2025-04-06,Chili's,48.0,chilis
+2025-04-13,Chili's,49.0,chilis
+2025-04-20,Chili's,52.0,chilis
+2025-04-27,Chili's,49.0,chilis
+2025-05-04,Chili's,51.0,chilis
+2025-05-11,Chili's,56.0,chilis
+2025-05-18,Chili's,54.0,chilis
+2025-05-25,Chili's,57.0,chilis
+2025-06-01,Chili's,54.0,chilis
+2025-06-08,Chili's,50.0,chilis
+2025-06-15,Chili's,50.0,chilis
+2025-06-22,Chili's,47.0,chilis
+2025-06-29,Chili's,52.0,chilis
+2025-07-06,Chili's,50.0,chilis
+2025-07-13,Chili's,54.0,chilis
+2025-07-20,Chili's,56.0,chilis
+2025-07-27,Chili's,58.0,chilis
+2025-08-03,Chili's,52.0,chilis
+2025-08-10,Chili's,49.0,chilis
+2025-08-17,Chili's,47.0,chilis
+2025-08-24,Chili's,44.0,chilis
+2025-08-31,Chili's,44.0,chilis
+2025-09-07,Chili's,38.0,chilis
+2025-09-14,Chili's,42.0,chilis
+2025-09-21,Chili's,46.0,chilis
+2025-09-28,Chili's,51.0,chilis
+2025-10-05,Chili's,49.0,chilis
+2025-10-12,Chili's,50.0,chilis
+2025-10-19,Chili's,50.0,chilis
+2025-10-26,Chili's,47.0,chilis
+2025-11-02,Chili's,54.0,chilis
+2025-11-09,Chili's,73.0,chilis
+2025-11-16,Chili's,64.0,chilis
+2025-11-23,Chili's,52.0,chilis
+2025-11-30,Chili's,46.0,chilis
+2025-12-07,Chili's,47.0,chilis
+2025-12-14,Chili's,47.0,chilis
+2025-12-21,Chili's,53.0,chilis
+2025-12-28,Chili's,63.0,chilis
+2026-01-04,Chili's,53.0,chilis
+2026-01-11,Chili's,51.0,chilis
+2026-01-18,Chili's,50.0,chilis
+2026-01-25,Chili's,50.0,chilis
+2026-02-01,Chili's,49.0,chilis
+2026-02-08,Chili's,49.0,chilis
+2026-02-15,Chili's,51.0,chilis
+2026-02-22,Chili's,50.0,chilis
+2026-03-01,Chili's,49.0,chilis
+2026-03-08,Chili's,53.0,chilis
+2026-03-15,Chili's,48.0,chilis
+2026-03-22,Chili's,48.0,chilis
+2026-03-29,Chili's,47.0,chilis
+2026-04-05,Chili's,46.0,chilis
+2026-04-12,Chili's,42.0,chilis
+2019-12-29,Triple Dipper,0.0,chilis
+2020-01-05,Triple Dipper,0.0,chilis
+2020-01-12,Triple Dipper,0.0,chilis
+2020-01-19,Triple Dipper,0.0,chilis
+2020-01-26,Triple Dipper,0.0,chilis
+2020-02-02,Triple Dipper,0.0,chilis
+2020-02-09,Triple Dipper,0.0,chilis
+2020-02-16,Triple Dipper,0.0,chilis
+2020-02-23,Triple Dipper,0.0,chilis
+2020-03-01,Triple Dipper,0.0,chilis
+2020-03-08,Triple Dipper,0.0,chilis
+2020-03-15,Triple Dipper,0.0,chilis
+2020-03-22,Triple Dipper,0.0,chilis
+2020-03-29,Triple Dipper,0.0,chilis
+2020-04-05,Triple Dipper,0.0,chilis
+2020-04-12,Triple Dipper,0.0,chilis
+2020-04-19,Triple Dipper,0.0,chilis
+2020-04-26,Triple Dipper,0.0,chilis
+2020-05-03,Triple Dipper,0.0,chilis
+2020-05-10,Triple Dipper,0.0,chilis
+2020-05-17,Triple Dipper,0.0,chilis
+2020-05-24,Triple Dipper,0.0,chilis
+2020-05-31,Triple Dipper,0.0,chilis
+2020-06-07,Triple Dipper,0.0,chilis
+2020-06-14,Triple Dipper,0.0,chilis
+2020-06-21,Triple Dipper,0.0,chilis
+2020-06-28,Triple Dipper,0.0,chilis
+2020-07-05,Triple Dipper,0.0,chilis
+2020-07-12,Triple Dipper,0.0,chilis
+2020-07-19,Triple Dipper,0.0,chilis
+2020-07-26,Triple Dipper,0.0,chilis
+2020-08-02,Triple Dipper,0.0,chilis
+2020-08-09,Triple Dipper,0.0,chilis
+2020-08-16,Triple Dipper,0.0,chilis
+2020-08-23,Triple Dipper,0.0,chilis
+2020-08-30,Triple Dipper,0.0,chilis
+2020-09-06,Triple Dipper,0.0,chilis
+2020-09-13,Triple Dipper,0.0,chilis
+2020-09-20,Triple Dipper,0.0,chilis
+2020-09-27,Triple Dipper,0.0,chilis
+2020-10-04,Triple Dipper,0.0,chilis
+2020-10-11,Triple Dipper,0.0,chilis
+2020-10-18,Triple Dipper,0.0,chilis
+2020-10-25,Triple Dipper,0.0,chilis
+2020-11-01,Triple Dipper,0.0,chilis
+2020-11-08,Triple Dipper,0.0,chilis
+2020-11-15,Triple Dipper,0.0,chilis
+2020-11-22,Triple Dipper,0.0,chilis
+2020-11-29,Triple Dipper,0.0,chilis
+2020-12-06,Triple Dipper,0.0,chilis
+2020-12-13,Triple Dipper,0.0,chilis
+2020-12-20,Triple Dipper,0.0,chilis
+2020-12-27,Triple Dipper,0.0,chilis
+2021-01-03,Triple Dipper,0.0,chilis
+2021-01-10,Triple Dipper,0.0,chilis
+2021-01-17,Triple Dipper,0.0,chilis
+2021-01-24,Triple Dipper,0.0,chilis
+2021-01-31,Triple Dipper,0.0,chilis
+2021-02-07,Triple Dipper,0.0,chilis
+2021-02-14,Triple Dipper,0.0,chilis
+2021-02-21,Triple Dipper,0.0,chilis
+2021-02-28,Triple Dipper,0.0,chilis
+2021-03-07,Triple Dipper,0.0,chilis
+2021-03-14,Triple Dipper,0.0,chilis
+2021-03-21,Triple Dipper,0.0,chilis
+2021-03-28,Triple Dipper,0.0,chilis
+2021-04-04,Triple Dipper,0.0,chilis
+2021-04-11,Triple Dipper,0.0,chilis
+2021-04-18,Triple Dipper,0.0,chilis
+2021-04-25,Triple Dipper,0.0,chilis
+2021-05-02,Triple Dipper,0.0,chilis
+2021-05-09,Triple Dipper,0.0,chilis
+2021-05-16,Triple Dipper,0.0,chilis
+2021-05-23,Triple Dipper,0.0,chilis
+2021-05-30,Triple Dipper,0.0,chilis
+2021-06-06,Triple Dipper,0.0,chilis
+2021-06-13,Triple Dipper,0.0,chilis
+2021-06-20,Triple Dipper,0.0,chilis
+2021-06-27,Triple Dipper,0.0,chilis
+2021-07-04,Triple Dipper,0.0,chilis
+2021-07-11,Triple Dipper,0.0,chilis
+2021-07-18,Triple Dipper,0.0,chilis
+2021-07-25,Triple Dipper,0.0,chilis
+2021-08-01,Triple Dipper,0.0,chilis
+2021-08-08,Triple Dipper,0.0,chilis
+2021-08-15,Triple Dipper,0.0,chilis
+2021-08-22,Triple Dipper,0.0,chilis
+2021-08-29,Triple Dipper,0.0,chilis
+2021-09-05,Triple Dipper,0.0,chilis
+2021-09-12,Triple Dipper,0.0,chilis
+2021-09-19,Triple Dipper,0.0,chilis
+2021-09-26,Triple Dipper,0.0,chilis
+2021-10-03,Triple Dipper,0.0,chilis
+2021-10-10,Triple Dipper,0.0,chilis
+2021-10-17,Triple Dipper,0.0,chilis
+2021-10-24,Triple Dipper,0.0,chilis
+2021-10-31,Triple Dipper,0.0,chilis
+2021-11-07,Triple Dipper,0.0,chilis
+2021-11-14,Triple Dipper,0.0,chilis
+2021-11-21,Triple Dipper,0.0,chilis
+2021-11-28,Triple Dipper,0.0,chilis
+2021-12-05,Triple Dipper,0.0,chilis
+2021-12-12,Triple Dipper,0.0,chilis
+2021-12-19,Triple Dipper,0.0,chilis
+2021-12-26,Triple Dipper,0.0,chilis
+2022-01-02,Triple Dipper,0.0,chilis
+2022-01-09,Triple Dipper,0.0,chilis
+2022-01-16,Triple Dipper,0.0,chilis
+2022-01-23,Triple Dipper,0.0,chilis
+2022-01-30,Triple Dipper,0.0,chilis
+2022-02-06,Triple Dipper,0.0,chilis
+2022-02-13,Triple Dipper,0.0,chilis
+2022-02-20,Triple Dipper,0.0,chilis
+2022-02-27,Triple Dipper,0.0,chilis
+2022-03-06,Triple Dipper,0.0,chilis
+2022-03-13,Triple Dipper,0.0,chilis
+2022-03-20,Triple Dipper,0.0,chilis
+2022-03-27,Triple Dipper,0.0,chilis
+2022-04-03,Triple Dipper,0.0,chilis
+2022-04-10,Triple Dipper,0.0,chilis
+2022-04-17,Triple Dipper,0.0,chilis
+2022-04-24,Triple Dipper,0.0,chilis
+2022-05-01,Triple Dipper,0.0,chilis
+2022-05-08,Triple Dipper,0.0,chilis
+2022-05-15,Triple Dipper,0.0,chilis
+2022-05-22,Triple Dipper,0.0,chilis
+2022-05-29,Triple Dipper,0.0,chilis
+2022-06-05,Triple Dipper,0.0,chilis
+2022-06-12,Triple Dipper,0.0,chilis
+2022-06-19,Triple Dipper,0.0,chilis
+2022-06-26,Triple Dipper,0.0,chilis
+2022-07-03,Triple Dipper,0.0,chilis
+2022-07-10,Triple Dipper,0.0,chilis
+2022-07-17,Triple Dipper,0.0,chilis
+2022-07-24,Triple Dipper,0.0,chilis
+2022-07-31,Triple Dipper,0.0,chilis
+2022-08-07,Triple Dipper,0.0,chilis
+2022-08-14,Triple Dipper,0.0,chilis
+2022-08-21,Triple Dipper,0.0,chilis
+2022-08-28,Triple Dipper,0.0,chilis
+2022-09-04,Triple Dipper,0.0,chilis
+2022-09-11,Triple Dipper,0.0,chilis
+2022-09-18,Triple Dipper,0.0,chilis
+2022-09-25,Triple Dipper,0.0,chilis
+2022-10-02,Triple Dipper,0.0,chilis
+2022-10-09,Triple Dipper,0.0,chilis
+2022-10-16,Triple Dipper,0.0,chilis
+2022-10-23,Triple Dipper,0.0,chilis
+2022-10-30,Triple Dipper,0.0,chilis
+2022-11-06,Triple Dipper,0.0,chilis
+2022-11-13,Triple Dipper,0.0,chilis
+2022-11-20,Triple Dipper,0.0,chilis
+2022-11-27,Triple Dipper,0.0,chilis
+2022-12-04,Triple Dipper,0.0,chilis
+2022-12-11,Triple Dipper,0.0,chilis
+2022-12-18,Triple Dipper,0.0,chilis
+2022-12-25,Triple Dipper,0.0,chilis
+2023-01-01,Triple Dipper,0.0,chilis
+2023-01-08,Triple Dipper,0.0,chilis
+2023-01-15,Triple Dipper,0.0,chilis
+2023-01-22,Triple Dipper,0.0,chilis
+2023-01-29,Triple Dipper,0.0,chilis
+2023-02-05,Triple Dipper,0.0,chilis
+2023-02-12,Triple Dipper,0.0,chilis
+2023-02-19,Triple Dipper,0.0,chilis
+2023-02-26,Triple Dipper,0.0,chilis
+2023-03-05,Triple Dipper,0.0,chilis
+2023-03-12,Triple Dipper,0.0,chilis
+2023-03-19,Triple Dipper,0.0,chilis
+2023-03-26,Triple Dipper,0.0,chilis
+2023-04-02,Triple Dipper,0.0,chilis
+2023-04-09,Triple Dipper,0.0,chilis
+2023-04-16,Triple Dipper,1.0,chilis
+2023-04-23,Triple Dipper,0.0,chilis
+2023-04-30,Triple Dipper,0.0,chilis
+2023-05-07,Triple Dipper,0.0,chilis
+2023-05-14,Triple Dipper,0.0,chilis
+2023-05-21,Triple Dipper,0.0,chilis
+2023-05-28,Triple Dipper,0.0,chilis
+2023-06-04,Triple Dipper,0.0,chilis
+2023-06-11,Triple Dipper,0.0,chilis
+2023-06-18,Triple Dipper,0.0,chilis
+2023-06-25,Triple Dipper,0.0,chilis
+2023-07-02,Triple Dipper,0.0,chilis
+2023-07-09,Triple Dipper,0.0,chilis
+2023-07-16,Triple Dipper,0.0,chilis
+2023-07-23,Triple Dipper,0.0,chilis
+2023-07-30,Triple Dipper,1.0,chilis
+2023-08-06,Triple Dipper,0.0,chilis
+2023-08-13,Triple Dipper,0.0,chilis
+2023-08-20,Triple Dipper,0.0,chilis
+2023-08-27,Triple Dipper,0.0,chilis
+2023-09-03,Triple Dipper,0.0,chilis
+2023-09-10,Triple Dipper,0.0,chilis
+2023-09-17,Triple Dipper,0.0,chilis
+2023-09-24,Triple Dipper,0.0,chilis
+2023-10-01,Triple Dipper,0.0,chilis
+2023-10-08,Triple Dipper,0.0,chilis
+2023-10-15,Triple Dipper,0.0,chilis
+2023-10-22,Triple Dipper,0.0,chilis
+2023-10-29,Triple Dipper,0.0,chilis
+2023-11-05,Triple Dipper,0.0,chilis
+2023-11-12,Triple Dipper,0.0,chilis
+2023-11-19,Triple Dipper,0.0,chilis
+2023-11-26,Triple Dipper,0.0,chilis
+2023-12-03,Triple Dipper,1.0,chilis
+2023-12-10,Triple Dipper,0.0,chilis
+2023-12-17,Triple Dipper,0.0,chilis
+2023-12-24,Triple Dipper,0.0,chilis
+2023-12-31,Triple Dipper,0.0,chilis
+2024-01-07,Triple Dipper,0.0,chilis
+2024-01-14,Triple Dipper,0.0,chilis
+2024-01-21,Triple Dipper,0.0,chilis
+2024-01-28,Triple Dipper,0.0,chilis
+2024-02-04,Triple Dipper,0.0,chilis
+2024-02-11,Triple Dipper,0.0,chilis
+2024-02-18,Triple Dipper,0.0,chilis
+2024-02-25,Triple Dipper,0.0,chilis
+2024-03-03,Triple Dipper,0.0,chilis
+2024-03-10,Triple Dipper,0.0,chilis
+2024-03-17,Triple Dipper,0.0,chilis
+2024-03-24,Triple Dipper,0.0,chilis
+2024-03-31,Triple Dipper,0.0,chilis
+2024-04-07,Triple Dipper,0.0,chilis
+2024-04-14,Triple Dipper,1.0,chilis
+2024-04-21,Triple Dipper,1.0,chilis
+2024-04-28,Triple Dipper,3.0,chilis
+2024-05-05,Triple Dipper,3.0,chilis
+2024-05-12,Triple Dipper,4.0,chilis
+2024-05-19,Triple Dipper,4.0,chilis
+2024-05-26,Triple Dipper,2.0,chilis
+2024-06-02,Triple Dipper,1.0,chilis
+2024-06-09,Triple Dipper,1.0,chilis
+2024-06-16,Triple Dipper,1.0,chilis
+2024-06-23,Triple Dipper,1.0,chilis
+2024-06-30,Triple Dipper,1.0,chilis
+2024-07-07,Triple Dipper,1.0,chilis
+2024-07-14,Triple Dipper,1.0,chilis
+2024-07-21,Triple Dipper,1.0,chilis
+2024-07-28,Triple Dipper,1.0,chilis
+2024-08-04,Triple Dipper,2.0,chilis
+2024-08-11,Triple Dipper,2.0,chilis
+2024-08-18,Triple Dipper,2.0,chilis
+2024-08-25,Triple Dipper,2.0,chilis
+2024-09-01,Triple Dipper,2.0,chilis
+2024-09-08,Triple Dipper,2.0,chilis
+2024-09-15,Triple Dipper,2.0,chilis
+2024-09-22,Triple Dipper,4.0,chilis
+2024-09-29,Triple Dipper,5.0,chilis
+2024-10-06,Triple Dipper,6.0,chilis
+2024-10-13,Triple Dipper,6.0,chilis
+2024-10-20,Triple Dipper,6.0,chilis
+2024-10-27,Triple Dipper,6.0,chilis
+2024-11-03,Triple Dipper,6.0,chilis
+2024-11-10,Triple Dipper,7.0,chilis
+2024-11-17,Triple Dipper,8.0,chilis
+2024-11-24,Triple Dipper,6.0,chilis
+2024-12-01,Triple Dipper,6.0,chilis
+2024-12-08,Triple Dipper,6.0,chilis
+2024-12-15,Triple Dipper,6.0,chilis
+2024-12-22,Triple Dipper,6.0,chilis
+2024-12-29,Triple Dipper,7.0,chilis
+2025-01-05,Triple Dipper,5.0,chilis
+2025-01-12,Triple Dipper,5.0,chilis
+2025-01-19,Triple Dipper,7.0,chilis
+2025-01-26,Triple Dipper,6.0,chilis
+2025-02-02,Triple Dipper,5.0,chilis
+2025-02-09,Triple Dipper,5.0,chilis
+2025-02-16,Triple Dipper,6.0,chilis
+2025-02-23,Triple Dipper,6.0,chilis
+2025-03-02,Triple Dipper,6.0,chilis
+2025-03-09,Triple Dipper,6.0,chilis
+2025-03-16,Triple Dipper,5.0,chilis
+2025-03-23,Triple Dipper,5.0,chilis
+2025-03-30,Triple Dipper,6.0,chilis
+2025-04-06,Triple Dipper,6.0,chilis
+2025-04-13,Triple Dipper,5.0,chilis
+2025-04-20,Triple Dipper,5.0,chilis
+2025-04-27,Triple Dipper,5.0,chilis
+2025-05-04,Triple Dipper,5.0,chilis
+2025-05-11,Triple Dipper,5.0,chilis
+2025-05-18,Triple Dipper,6.0,chilis
+2025-05-25,Triple Dipper,5.0,chilis
+2025-06-01,Triple Dipper,6.0,chilis
+2025-06-08,Triple Dipper,5.0,chilis
+2025-06-15,Triple Dipper,5.0,chilis
+2025-06-22,Triple Dipper,5.0,chilis
+2025-06-29,Triple Dipper,5.0,chilis
+2025-07-06,Triple Dipper,5.0,chilis
+2025-07-13,Triple Dipper,5.0,chilis
+2025-07-20,Triple Dipper,6.0,chilis
+2025-07-27,Triple Dipper,5.0,chilis
+2025-08-03,Triple Dipper,5.0,chilis
+2025-08-10,Triple Dipper,5.0,chilis
+2025-08-17,Triple Dipper,5.0,chilis
+2025-08-24,Triple Dipper,5.0,chilis
+2025-08-31,Triple Dipper,5.0,chilis
+2025-09-07,Triple Dipper,4.0,chilis
+2025-09-14,Triple Dipper,5.0,chilis
+2025-09-21,Triple Dipper,6.0,chilis
+2025-09-28,Triple Dipper,6.0,chilis
+2025-10-05,Triple Dipper,5.0,chilis
+2025-10-12,Triple Dipper,5.0,chilis
+2025-10-19,Triple Dipper,5.0,chilis
+2025-10-26,Triple Dipper,4.0,chilis
+2025-11-02,Triple Dipper,6.0,chilis
+2025-11-09,Triple Dipper,7.0,chilis
+2025-11-16,Triple Dipper,6.0,chilis
+2025-11-23,Triple Dipper,6.0,chilis
+2025-11-30,Triple Dipper,5.0,chilis
+2025-12-07,Triple Dipper,4.0,chilis
+2025-12-14,Triple Dipper,5.0,chilis
+2025-12-21,Triple Dipper,5.0,chilis
+2025-12-28,Triple Dipper,6.0,chilis
+2026-01-04,Triple Dipper,5.0,chilis
+2026-01-11,Triple Dipper,5.0,chilis
+2026-01-18,Triple Dipper,5.0,chilis
+2026-01-25,Triple Dipper,6.0,chilis
+2026-02-01,Triple Dipper,6.0,chilis
+2026-02-08,Triple Dipper,5.0,chilis
+2026-02-15,Triple Dipper,5.0,chilis
+2026-02-22,Triple Dipper,5.0,chilis
+2026-03-01,Triple Dipper,6.0,chilis
+2026-03-08,Triple Dipper,6.0,chilis
+2026-03-15,Triple Dipper,5.0,chilis
+2026-03-22,Triple Dipper,5.0,chilis
+2026-03-29,Triple Dipper,5.0,chilis
+2026-04-05,Triple Dipper,4.0,chilis
+2026-04-12,Triple Dipper,4.0,chilis
+2019-12-29,Chili's cheese pull,0.0,chilis
+2020-01-05,Chili's cheese pull,0.0,chilis
+2020-01-12,Chili's cheese pull,0.0,chilis
+2020-01-19,Chili's cheese pull,0.0,chilis
+2020-01-26,Chili's cheese pull,0.0,chilis
+2020-02-02,Chili's cheese pull,0.0,chilis
+2020-02-09,Chili's cheese pull,0.0,chilis
+2020-02-16,Chili's cheese pull,0.0,chilis
+2020-02-23,Chili's cheese pull,0.0,chilis
+2020-03-01,Chili's cheese pull,0.0,chilis
+2020-03-08,Chili's cheese pull,0.0,chilis
+2020-03-15,Chili's cheese pull,0.0,chilis
+2020-03-22,Chili's cheese pull,0.0,chilis
+2020-03-29,Chili's cheese pull,0.0,chilis
+2020-04-05,Chili's cheese pull,0.0,chilis
+2020-04-12,Chili's cheese pull,0.0,chilis
+2020-04-19,Chili's cheese pull,0.0,chilis
+2020-04-26,Chili's cheese pull,0.0,chilis
+2020-05-03,Chili's cheese pull,0.0,chilis
+2020-05-10,Chili's cheese pull,0.0,chilis
+2020-05-17,Chili's cheese pull,0.0,chilis
+2020-05-24,Chili's cheese pull,0.0,chilis
+2020-05-31,Chili's cheese pull,0.0,chilis
+2020-06-07,Chili's cheese pull,0.0,chilis
+2020-06-14,Chili's cheese pull,0.0,chilis
+2020-06-21,Chili's cheese pull,0.0,chilis
+2020-06-28,Chili's cheese pull,0.0,chilis
+2020-07-05,Chili's cheese pull,0.0,chilis
+2020-07-12,Chili's cheese pull,0.0,chilis
+2020-07-19,Chili's cheese pull,0.0,chilis
+2020-07-26,Chili's cheese pull,0.0,chilis
+2020-08-02,Chili's cheese pull,0.0,chilis
+2020-08-09,Chili's cheese pull,0.0,chilis
+2020-08-16,Chili's cheese pull,0.0,chilis
+2020-08-23,Chili's cheese pull,0.0,chilis
+2020-08-30,Chili's cheese pull,0.0,chilis
+2020-09-06,Chili's cheese pull,0.0,chilis
+2020-09-13,Chili's cheese pull,0.0,chilis
+2020-09-20,Chili's cheese pull,0.0,chilis
+2020-09-27,Chili's cheese pull,0.0,chilis
+2020-10-04,Chili's cheese pull,0.0,chilis
+2020-10-11,Chili's cheese pull,0.0,chilis
+2020-10-18,Chili's cheese pull,0.0,chilis
+2020-10-25,Chili's cheese pull,0.0,chilis
+2020-11-01,Chili's cheese pull,0.0,chilis
+2020-11-08,Chili's cheese pull,0.0,chilis
+2020-11-15,Chili's cheese pull,0.0,chilis
+2020-11-22,Chili's cheese pull,0.0,chilis
+2020-11-29,Chili's cheese pull,0.0,chilis
+2020-12-06,Chili's cheese pull,0.0,chilis
+2020-12-13,Chili's cheese pull,0.0,chilis
+2020-12-20,Chili's cheese pull,0.0,chilis
+2020-12-27,Chili's cheese pull,0.0,chilis
+2021-01-03,Chili's cheese pull,0.0,chilis
+2021-01-10,Chili's cheese pull,0.0,chilis
+2021-01-17,Chili's cheese pull,0.0,chilis
+2021-01-24,Chili's cheese pull,0.0,chilis
+2021-01-31,Chili's cheese pull,0.0,chilis
+2021-02-07,Chili's cheese pull,0.0,chilis
+2021-02-14,Chili's cheese pull,0.0,chilis
+2021-02-21,Chili's cheese pull,0.0,chilis
+2021-02-28,Chili's cheese pull,0.0,chilis
+2021-03-07,Chili's cheese pull,0.0,chilis
+2021-03-14,Chili's cheese pull,0.0,chilis
+2021-03-21,Chili's cheese pull,0.0,chilis
+2021-03-28,Chili's cheese pull,0.0,chilis
+2021-04-04,Chili's cheese pull,0.0,chilis
+2021-04-11,Chili's cheese pull,0.0,chilis
+2021-04-18,Chili's cheese pull,0.0,chilis
+2021-04-25,Chili's cheese pull,0.0,chilis
+2021-05-02,Chili's cheese pull,0.0,chilis
+2021-05-09,Chili's cheese pull,0.0,chilis
+2021-05-16,Chili's cheese pull,0.0,chilis
+2021-05-23,Chili's cheese pull,0.0,chilis
+2021-05-30,Chili's cheese pull,0.0,chilis
+2021-06-06,Chili's cheese pull,0.0,chilis
+2021-06-13,Chili's cheese pull,0.0,chilis
+2021-06-20,Chili's cheese pull,0.0,chilis
+2021-06-27,Chili's cheese pull,0.0,chilis
+2021-07-04,Chili's cheese pull,0.0,chilis
+2021-07-11,Chili's cheese pull,0.0,chilis
+2021-07-18,Chili's cheese pull,0.0,chilis
+2021-07-25,Chili's cheese pull,0.0,chilis
+2021-08-01,Chili's cheese pull,0.0,chilis
+2021-08-08,Chili's cheese pull,0.0,chilis
+2021-08-15,Chili's cheese pull,0.0,chilis
+2021-08-22,Chili's cheese pull,0.0,chilis
+2021-08-29,Chili's cheese pull,0.0,chilis
+2021-09-05,Chili's cheese pull,0.0,chilis
+2021-09-12,Chili's cheese pull,0.0,chilis
+2021-09-19,Chili's cheese pull,0.0,chilis
+2021-09-26,Chili's cheese pull,0.0,chilis
+2021-10-03,Chili's cheese pull,0.0,chilis
+2021-10-10,Chili's cheese pull,0.0,chilis
+2021-10-17,Chili's cheese pull,0.0,chilis
+2021-10-24,Chili's cheese pull,0.0,chilis
+2021-10-31,Chili's cheese pull,0.0,chilis
+2021-11-07,Chili's cheese pull,0.0,chilis
+2021-11-14,Chili's cheese pull,0.0,chilis
+2021-11-21,Chili's cheese pull,0.0,chilis
+2021-11-28,Chili's cheese pull,0.0,chilis
+2021-12-05,Chili's cheese pull,0.0,chilis
+2021-12-12,Chili's cheese pull,0.0,chilis
+2021-12-19,Chili's cheese pull,0.0,chilis
+2021-12-26,Chili's cheese pull,0.0,chilis
+2022-01-02,Chili's cheese pull,0.0,chilis
+2022-01-09,Chili's cheese pull,0.0,chilis
+2022-01-16,Chili's cheese pull,0.0,chilis
+2022-01-23,Chili's cheese pull,0.0,chilis
+2022-01-30,Chili's cheese pull,0.0,chilis
+2022-02-06,Chili's cheese pull,0.0,chilis
+2022-02-13,Chili's cheese pull,0.0,chilis
+2022-02-20,Chili's cheese pull,0.0,chilis
+2022-02-27,Chili's cheese pull,0.0,chilis
+2022-03-06,Chili's cheese pull,0.0,chilis
+2022-03-13,Chili's cheese pull,0.0,chilis
+2022-03-20,Chili's cheese pull,0.0,chilis
+2022-03-27,Chili's cheese pull,0.0,chilis
+2022-04-03,Chili's cheese pull,0.0,chilis
+2022-04-10,Chili's cheese pull,0.0,chilis
+2022-04-17,Chili's cheese pull,0.0,chilis
+2022-04-24,Chili's cheese pull,0.0,chilis
+2022-05-01,Chili's cheese pull,0.0,chilis
+2022-05-08,Chili's cheese pull,0.0,chilis
+2022-05-15,Chili's cheese pull,0.0,chilis
+2022-05-22,Chili's cheese pull,0.0,chilis
+2022-05-29,Chili's cheese pull,0.0,chilis
+2022-06-05,Chili's cheese pull,0.0,chilis
+2022-06-12,Chili's cheese pull,0.0,chilis
+2022-06-19,Chili's cheese pull,0.0,chilis
+2022-06-26,Chili's cheese pull,0.0,chilis
+2022-07-03,Chili's cheese pull,0.0,chilis
+2022-07-10,Chili's cheese pull,0.0,chilis
+2022-07-17,Chili's cheese pull,0.0,chilis
+2022-07-24,Chili's cheese pull,0.0,chilis
+2022-07-31,Chili's cheese pull,0.0,chilis
+2022-08-07,Chili's cheese pull,0.0,chilis
+2022-08-14,Chili's cheese pull,0.0,chilis
+2022-08-21,Chili's cheese pull,0.0,chilis
+2022-08-28,Chili's cheese pull,0.0,chilis
+2022-09-04,Chili's cheese pull,0.0,chilis
+2022-09-11,Chili's cheese pull,0.0,chilis
+2022-09-18,Chili's cheese pull,0.0,chilis
+2022-09-25,Chili's cheese pull,0.0,chilis
+2022-10-02,Chili's cheese pull,0.0,chilis
+2022-10-09,Chili's cheese pull,0.0,chilis
+2022-10-16,Chili's cheese pull,0.0,chilis
+2022-10-23,Chili's cheese pull,0.0,chilis
+2022-10-30,Chili's cheese pull,0.0,chilis
+2022-11-06,Chili's cheese pull,0.0,chilis
+2022-11-13,Chili's cheese pull,0.0,chilis
+2022-11-20,Chili's cheese pull,0.0,chilis
+2022-11-27,Chili's cheese pull,0.0,chilis
+2022-12-04,Chili's cheese pull,0.0,chilis
+2022-12-11,Chili's cheese pull,0.0,chilis
+2022-12-18,Chili's cheese pull,0.0,chilis
+2022-12-25,Chili's cheese pull,0.0,chilis
+2023-01-01,Chili's cheese pull,0.0,chilis
+2023-01-08,Chili's cheese pull,0.0,chilis
+2023-01-15,Chili's cheese pull,0.0,chilis
+2023-01-22,Chili's cheese pull,0.0,chilis
+2023-01-29,Chili's cheese pull,0.0,chilis
+2023-02-05,Chili's cheese pull,0.0,chilis
+2023-02-12,Chili's cheese pull,0.0,chilis
+2023-02-19,Chili's cheese pull,0.0,chilis
+2023-02-26,Chili's cheese pull,0.0,chilis
+2023-03-05,Chili's cheese pull,0.0,chilis
+2023-03-12,Chili's cheese pull,0.0,chilis
+2023-03-19,Chili's cheese pull,0.0,chilis
+2023-03-26,Chili's cheese pull,0.0,chilis
+2023-04-02,Chili's cheese pull,0.0,chilis
+2023-04-09,Chili's cheese pull,0.0,chilis
+2023-04-16,Chili's cheese pull,0.0,chilis
+2023-04-23,Chili's cheese pull,0.0,chilis
+2023-04-30,Chili's cheese pull,0.0,chilis
+2023-05-07,Chili's cheese pull,0.0,chilis
+2023-05-14,Chili's cheese pull,0.0,chilis
+2023-05-21,Chili's cheese pull,0.0,chilis
+2023-05-28,Chili's cheese pull,0.0,chilis
+2023-06-04,Chili's cheese pull,0.0,chilis
+2023-06-11,Chili's cheese pull,0.0,chilis
+2023-06-18,Chili's cheese pull,0.0,chilis
+2023-06-25,Chili's cheese pull,0.0,chilis
+2023-07-02,Chili's cheese pull,0.0,chilis
+2023-07-09,Chili's cheese pull,0.0,chilis
+2023-07-16,Chili's cheese pull,0.0,chilis
+2023-07-23,Chili's cheese pull,0.0,chilis
+2023-07-30,Chili's cheese pull,0.0,chilis
+2023-08-06,Chili's cheese pull,0.0,chilis
+2023-08-13,Chili's cheese pull,0.0,chilis
+2023-08-20,Chili's cheese pull,0.0,chilis
+2023-08-27,Chili's cheese pull,0.0,chilis
+2023-09-03,Chili's cheese pull,0.0,chilis
+2023-09-10,Chili's cheese pull,0.0,chilis
+2023-09-17,Chili's cheese pull,0.0,chilis
+2023-09-24,Chili's cheese pull,0.0,chilis
+2023-10-01,Chili's cheese pull,0.0,chilis
+2023-10-08,Chili's cheese pull,0.0,chilis
+2023-10-15,Chili's cheese pull,0.0,chilis
+2023-10-22,Chili's cheese pull,0.0,chilis
+2023-10-29,Chili's cheese pull,0.0,chilis
+2023-11-05,Chili's cheese pull,0.0,chilis
+2023-11-12,Chili's cheese pull,0.0,chilis
+2023-11-19,Chili's cheese pull,0.0,chilis
+2023-11-26,Chili's cheese pull,0.0,chilis
+2023-12-03,Chili's cheese pull,0.0,chilis
+2023-12-10,Chili's cheese pull,0.0,chilis
+2023-12-17,Chili's cheese pull,0.0,chilis
+2023-12-24,Chili's cheese pull,0.0,chilis
+2023-12-31,Chili's cheese pull,0.0,chilis
+2024-01-07,Chili's cheese pull,0.0,chilis
+2024-01-14,Chili's cheese pull,0.0,chilis
+2024-01-21,Chili's cheese pull,0.0,chilis
+2024-01-28,Chili's cheese pull,0.0,chilis
+2024-02-04,Chili's cheese pull,0.0,chilis
+2024-02-11,Chili's cheese pull,0.0,chilis
+2024-02-18,Chili's cheese pull,0.0,chilis
+2024-02-25,Chili's cheese pull,0.0,chilis
+2024-03-03,Chili's cheese pull,0.0,chilis
+2024-03-10,Chili's cheese pull,0.0,chilis
+2024-03-17,Chili's cheese pull,0.0,chilis
+2024-03-24,Chili's cheese pull,0.0,chilis
+2024-03-31,Chili's cheese pull,0.0,chilis
+2024-04-07,Chili's cheese pull,0.0,chilis
+2024-04-14,Chili's cheese pull,0.0,chilis
+2024-04-21,Chili's cheese pull,0.0,chilis
+2024-04-28,Chili's cheese pull,0.0,chilis
+2024-05-05,Chili's cheese pull,0.0,chilis
+2024-05-12,Chili's cheese pull,0.0,chilis
+2024-05-19,Chili's cheese pull,0.0,chilis
+2024-05-26,Chili's cheese pull,0.0,chilis
+2024-06-02,Chili's cheese pull,0.0,chilis
+2024-06-09,Chili's cheese pull,0.0,chilis
+2024-06-16,Chili's cheese pull,0.0,chilis
+2024-06-23,Chili's cheese pull,0.0,chilis
+2024-06-30,Chili's cheese pull,0.0,chilis
+2024-07-07,Chili's cheese pull,0.0,chilis
+2024-07-14,Chili's cheese pull,0.0,chilis
+2024-07-21,Chili's cheese pull,0.0,chilis
+2024-07-28,Chili's cheese pull,0.0,chilis
+2024-08-04,Chili's cheese pull,0.0,chilis
+2024-08-11,Chili's cheese pull,0.0,chilis
+2024-08-18,Chili's cheese pull,0.0,chilis
+2024-08-25,Chili's cheese pull,0.0,chilis
+2024-09-01,Chili's cheese pull,0.0,chilis
+2024-09-08,Chili's cheese pull,0.0,chilis
+2024-09-15,Chili's cheese pull,0.0,chilis
+2024-09-22,Chili's cheese pull,0.0,chilis
+2024-09-29,Chili's cheese pull,0.0,chilis
+2024-10-06,Chili's cheese pull,0.0,chilis
+2024-10-13,Chili's cheese pull,0.0,chilis
+2024-10-20,Chili's cheese pull,0.0,chilis
+2024-10-27,Chili's cheese pull,0.0,chilis
+2024-11-03,Chili's cheese pull,0.0,chilis
+2024-11-10,Chili's cheese pull,0.0,chilis
+2024-11-17,Chili's cheese pull,0.0,chilis
+2024-11-24,Chili's cheese pull,0.0,chilis
+2024-12-01,Chili's cheese pull,0.0,chilis
+2024-12-08,Chili's cheese pull,0.0,chilis
+2024-12-15,Chili's cheese pull,0.0,chilis
+2024-12-22,Chili's cheese pull,0.0,chilis
+2024-12-29,Chili's cheese pull,0.0,chilis
+2025-01-05,Chili's cheese pull,0.0,chilis
+2025-01-12,Chili's cheese pull,0.0,chilis
+2025-01-19,Chili's cheese pull,0.0,chilis
+2025-01-26,Chili's cheese pull,0.0,chilis
+2025-02-02,Chili's cheese pull,0.0,chilis
+2025-02-09,Chili's cheese pull,0.0,chilis
+2025-02-16,Chili's cheese pull,0.0,chilis
+2025-02-23,Chili's cheese pull,0.0,chilis
+2025-03-02,Chili's cheese pull,0.0,chilis
+2025-03-09,Chili's cheese pull,0.0,chilis
+2025-03-16,Chili's cheese pull,0.0,chilis
+2025-03-23,Chili's cheese pull,0.0,chilis
+2025-03-30,Chili's cheese pull,0.0,chilis
+2025-04-06,Chili's cheese pull,0.0,chilis
+2025-04-13,Chili's cheese pull,0.0,chilis
+2025-04-20,Chili's cheese pull,0.0,chilis
+2025-04-27,Chili's cheese pull,0.0,chilis
+2025-05-04,Chili's cheese pull,0.0,chilis
+2025-05-11,Chili's cheese pull,0.0,chilis
+2025-05-18,Chili's cheese pull,0.0,chilis
+2025-05-25,Chili's cheese pull,0.0,chilis
+2025-06-01,Chili's cheese pull,0.0,chilis
+2025-06-08,Chili's cheese pull,0.0,chilis
+2025-06-15,Chili's cheese pull,0.0,chilis
+2025-06-22,Chili's cheese pull,0.0,chilis
+2025-06-29,Chili's cheese pull,0.0,chilis
+2025-07-06,Chili's cheese pull,0.0,chilis
+2025-07-13,Chili's cheese pull,0.0,chilis
+2025-07-20,Chili's cheese pull,0.0,chilis
+2025-07-27,Chili's cheese pull,0.0,chilis
+2025-08-03,Chili's cheese pull,0.0,chilis
+2025-08-10,Chili's cheese pull,0.0,chilis
+2025-08-17,Chili's cheese pull,0.0,chilis
+2025-08-24,Chili's cheese pull,0.0,chilis
+2025-08-31,Chili's cheese pull,0.0,chilis
+2025-09-07,Chili's cheese pull,0.0,chilis
+2025-09-14,Chili's cheese pull,0.0,chilis
+2025-09-21,Chili's cheese pull,0.0,chilis
+2025-09-28,Chili's cheese pull,0.0,chilis
+2025-10-05,Chili's cheese pull,0.0,chilis
+2025-10-12,Chili's cheese pull,0.0,chilis
+2025-10-19,Chili's cheese pull,0.0,chilis
+2025-10-26,Chili's cheese pull,0.0,chilis
+2025-11-02,Chili's cheese pull,0.0,chilis
+2025-11-09,Chili's cheese pull,0.0,chilis
+2025-11-16,Chili's cheese pull,0.0,chilis
+2025-11-23,Chili's cheese pull,0.0,chilis
+2025-11-30,Chili's cheese pull,0.0,chilis
+2025-12-07,Chili's cheese pull,0.0,chilis
+2025-12-14,Chili's cheese pull,0.0,chilis
+2025-12-21,Chili's cheese pull,0.0,chilis
+2025-12-28,Chili's cheese pull,0.0,chilis
+2026-01-04,Chili's cheese pull,0.0,chilis
+2026-01-11,Chili's cheese pull,0.0,chilis
+2026-01-18,Chili's cheese pull,0.0,chilis
+2026-01-25,Chili's cheese pull,0.0,chilis
+2026-02-01,Chili's cheese pull,0.0,chilis
+2026-02-08,Chili's cheese pull,0.0,chilis
+2026-02-15,Chili's cheese pull,0.0,chilis
+2026-02-22,Chili's cheese pull,0.0,chilis
+2026-03-01,Chili's cheese pull,0.0,chilis
+2026-03-08,Chili's cheese pull,0.0,chilis
+2026-03-15,Chili's cheese pull,0.0,chilis
+2026-03-22,Chili's cheese pull,0.0,chilis
+2026-03-29,Chili's cheese pull,0.0,chilis
+2026-04-05,Chili's cheese pull,0.0,chilis
+2026-04-12,Chili's cheese pull,0.0,chilis
+2019-12-29,mozzarella sticks Chili's,0.0,chilis
+2020-01-05,mozzarella sticks Chili's,0.0,chilis
+2020-01-12,mozzarella sticks Chili's,0.0,chilis
+2020-01-19,mozzarella sticks Chili's,0.0,chilis
+2020-01-26,mozzarella sticks Chili's,0.0,chilis
+2020-02-02,mozzarella sticks Chili's,0.0,chilis
+2020-02-09,mozzarella sticks Chili's,0.0,chilis
+2020-02-16,mozzarella sticks Chili's,0.0,chilis
+2020-02-23,mozzarella sticks Chili's,0.0,chilis
+2020-03-01,mozzarella sticks Chili's,0.0,chilis
+2020-03-08,mozzarella sticks Chili's,0.0,chilis
+2020-03-15,mozzarella sticks Chili's,0.0,chilis
+2020-03-22,mozzarella sticks Chili's,0.0,chilis
+2020-03-29,mozzarella sticks Chili's,0.0,chilis
+2020-04-05,mozzarella sticks Chili's,0.0,chilis
+2020-04-12,mozzarella sticks Chili's,0.0,chilis
+2020-04-19,mozzarella sticks Chili's,0.0,chilis
+2020-04-26,mozzarella sticks Chili's,0.0,chilis
+2020-05-03,mozzarella sticks Chili's,0.0,chilis
+2020-05-10,mozzarella sticks Chili's,0.0,chilis
+2020-05-17,mozzarella sticks Chili's,0.0,chilis
+2020-05-24,mozzarella sticks Chili's,0.0,chilis
+2020-05-31,mozzarella sticks Chili's,0.0,chilis
+2020-06-07,mozzarella sticks Chili's,0.0,chilis
+2020-06-14,mozzarella sticks Chili's,0.0,chilis
+2020-06-21,mozzarella sticks Chili's,0.0,chilis
+2020-06-28,mozzarella sticks Chili's,0.0,chilis
+2020-07-05,mozzarella sticks Chili's,0.0,chilis
+2020-07-12,mozzarella sticks Chili's,0.0,chilis
+2020-07-19,mozzarella sticks Chili's,0.0,chilis
+2020-07-26,mozzarella sticks Chili's,0.0,chilis
+2020-08-02,mozzarella sticks Chili's,0.0,chilis
+2020-08-09,mozzarella sticks Chili's,0.0,chilis
+2020-08-16,mozzarella sticks Chili's,0.0,chilis
+2020-08-23,mozzarella sticks Chili's,0.0,chilis
+2020-08-30,mozzarella sticks Chili's,0.0,chilis
+2020-09-06,mozzarella sticks Chili's,0.0,chilis
+2020-09-13,mozzarella sticks Chili's,0.0,chilis
+2020-09-20,mozzarella sticks Chili's,0.0,chilis
+2020-09-27,mozzarella sticks Chili's,0.0,chilis
+2020-10-04,mozzarella sticks Chili's,0.0,chilis
+2020-10-11,mozzarella sticks Chili's,0.0,chilis
+2020-10-18,mozzarella sticks Chili's,0.0,chilis
+2020-10-25,mozzarella sticks Chili's,0.0,chilis
+2020-11-01,mozzarella sticks Chili's,0.0,chilis
+2020-11-08,mozzarella sticks Chili's,0.0,chilis
+2020-11-15,mozzarella sticks Chili's,0.0,chilis
+2020-11-22,mozzarella sticks Chili's,0.0,chilis
+2020-11-29,mozzarella sticks Chili's,0.0,chilis
+2020-12-06,mozzarella sticks Chili's,0.0,chilis
+2020-12-13,mozzarella sticks Chili's,0.0,chilis
+2020-12-20,mozzarella sticks Chili's,0.0,chilis
+2020-12-27,mozzarella sticks Chili's,0.0,chilis
+2021-01-03,mozzarella sticks Chili's,0.0,chilis
+2021-01-10,mozzarella sticks Chili's,0.0,chilis
+2021-01-17,mozzarella sticks Chili's,0.0,chilis
+2021-01-24,mozzarella sticks Chili's,0.0,chilis
+2021-01-31,mozzarella sticks Chili's,0.0,chilis
+2021-02-07,mozzarella sticks Chili's,0.0,chilis
+2021-02-14,mozzarella sticks Chili's,0.0,chilis
+2021-02-21,mozzarella sticks Chili's,0.0,chilis
+2021-02-28,mozzarella sticks Chili's,0.0,chilis
+2021-03-07,mozzarella sticks Chili's,0.0,chilis
+2021-03-14,mozzarella sticks Chili's,0.0,chilis
+2021-03-21,mozzarella sticks Chili's,0.0,chilis
+2021-03-28,mozzarella sticks Chili's,0.0,chilis
+2021-04-04,mozzarella sticks Chili's,0.0,chilis
+2021-04-11,mozzarella sticks Chili's,0.0,chilis
+2021-04-18,mozzarella sticks Chili's,0.0,chilis
+2021-04-25,mozzarella sticks Chili's,0.0,chilis
+2021-05-02,mozzarella sticks Chili's,0.0,chilis
+2021-05-09,mozzarella sticks Chili's,0.0,chilis
+2021-05-16,mozzarella sticks Chili's,0.0,chilis
+2021-05-23,mozzarella sticks Chili's,0.0,chilis
+2021-05-30,mozzarella sticks Chili's,0.0,chilis
+2021-06-06,mozzarella sticks Chili's,0.0,chilis
+2021-06-13,mozzarella sticks Chili's,0.0,chilis
+2021-06-20,mozzarella sticks Chili's,0.0,chilis
+2021-06-27,mozzarella sticks Chili's,0.0,chilis
+2021-07-04,mozzarella sticks Chili's,0.0,chilis
+2021-07-11,mozzarella sticks Chili's,0.0,chilis
+2021-07-18,mozzarella sticks Chili's,0.0,chilis
+2021-07-25,mozzarella sticks Chili's,0.0,chilis
+2021-08-01,mozzarella sticks Chili's,0.0,chilis
+2021-08-08,mozzarella sticks Chili's,0.0,chilis
+2021-08-15,mozzarella sticks Chili's,0.0,chilis
+2021-08-22,mozzarella sticks Chili's,0.0,chilis
+2021-08-29,mozzarella sticks Chili's,0.0,chilis
+2021-09-05,mozzarella sticks Chili's,0.0,chilis
+2021-09-12,mozzarella sticks Chili's,0.0,chilis
+2021-09-19,mozzarella sticks Chili's,0.0,chilis
+2021-09-26,mozzarella sticks Chili's,0.0,chilis
+2021-10-03,mozzarella sticks Chili's,0.0,chilis
+2021-10-10,mozzarella sticks Chili's,0.0,chilis
+2021-10-17,mozzarella sticks Chili's,0.0,chilis
+2021-10-24,mozzarella sticks Chili's,0.0,chilis
+2021-10-31,mozzarella sticks Chili's,0.0,chilis
+2021-11-07,mozzarella sticks Chili's,0.0,chilis
+2021-11-14,mozzarella sticks Chili's,0.0,chilis
+2021-11-21,mozzarella sticks Chili's,0.0,chilis
+2021-11-28,mozzarella sticks Chili's,0.0,chilis
+2021-12-05,mozzarella sticks Chili's,0.0,chilis
+2021-12-12,mozzarella sticks Chili's,0.0,chilis
+2021-12-19,mozzarella sticks Chili's,0.0,chilis
+2021-12-26,mozzarella sticks Chili's,0.0,chilis
+2022-01-02,mozzarella sticks Chili's,0.0,chilis
+2022-01-09,mozzarella sticks Chili's,0.0,chilis
+2022-01-16,mozzarella sticks Chili's,0.0,chilis
+2022-01-23,mozzarella sticks Chili's,0.0,chilis
+2022-01-30,mozzarella sticks Chili's,0.0,chilis
+2022-02-06,mozzarella sticks Chili's,0.0,chilis
+2022-02-13,mozzarella sticks Chili's,0.0,chilis
+2022-02-20,mozzarella sticks Chili's,0.0,chilis
+2022-02-27,mozzarella sticks Chili's,0.0,chilis
+2022-03-06,mozzarella sticks Chili's,0.0,chilis
+2022-03-13,mozzarella sticks Chili's,0.0,chilis
+2022-03-20,mozzarella sticks Chili's,0.0,chilis
+2022-03-27,mozzarella sticks Chili's,0.0,chilis
+2022-04-03,mozzarella sticks Chili's,0.0,chilis
+2022-04-10,mozzarella sticks Chili's,0.0,chilis
+2022-04-17,mozzarella sticks Chili's,0.0,chilis
+2022-04-24,mozzarella sticks Chili's,0.0,chilis
+2022-05-01,mozzarella sticks Chili's,0.0,chilis
+2022-05-08,mozzarella sticks Chili's,0.0,chilis
+2022-05-15,mozzarella sticks Chili's,0.0,chilis
+2022-05-22,mozzarella sticks Chili's,0.0,chilis
+2022-05-29,mozzarella sticks Chili's,0.0,chilis
+2022-06-05,mozzarella sticks Chili's,0.0,chilis
+2022-06-12,mozzarella sticks Chili's,0.0,chilis
+2022-06-19,mozzarella sticks Chili's,0.0,chilis
+2022-06-26,mozzarella sticks Chili's,0.0,chilis
+2022-07-03,mozzarella sticks Chili's,0.0,chilis
+2022-07-10,mozzarella sticks Chili's,0.0,chilis
+2022-07-17,mozzarella sticks Chili's,0.0,chilis
+2022-07-24,mozzarella sticks Chili's,0.0,chilis
+2022-07-31,mozzarella sticks Chili's,0.0,chilis
+2022-08-07,mozzarella sticks Chili's,0.0,chilis
+2022-08-14,mozzarella sticks Chili's,0.0,chilis
+2022-08-21,mozzarella sticks Chili's,0.0,chilis
+2022-08-28,mozzarella sticks Chili's,0.0,chilis
+2022-09-04,mozzarella sticks Chili's,0.0,chilis
+2022-09-11,mozzarella sticks Chili's,0.0,chilis
+2022-09-18,mozzarella sticks Chili's,0.0,chilis
+2022-09-25,mozzarella sticks Chili's,0.0,chilis
+2022-10-02,mozzarella sticks Chili's,0.0,chilis
+2022-10-09,mozzarella sticks Chili's,0.0,chilis
+2022-10-16,mozzarella sticks Chili's,0.0,chilis
+2022-10-23,mozzarella sticks Chili's,0.0,chilis
+2022-10-30,mozzarella sticks Chili's,0.0,chilis
+2022-11-06,mozzarella sticks Chili's,0.0,chilis
+2022-11-13,mozzarella sticks Chili's,0.0,chilis
+2022-11-20,mozzarella sticks Chili's,0.0,chilis
+2022-11-27,mozzarella sticks Chili's,0.0,chilis
+2022-12-04,mozzarella sticks Chili's,0.0,chilis
+2022-12-11,mozzarella sticks Chili's,0.0,chilis
+2022-12-18,mozzarella sticks Chili's,0.0,chilis
+2022-12-25,mozzarella sticks Chili's,0.0,chilis
+2023-01-01,mozzarella sticks Chili's,0.0,chilis
+2023-01-08,mozzarella sticks Chili's,0.0,chilis
+2023-01-15,mozzarella sticks Chili's,0.0,chilis
+2023-01-22,mozzarella sticks Chili's,0.0,chilis
+2023-01-29,mozzarella sticks Chili's,0.0,chilis
+2023-02-05,mozzarella sticks Chili's,0.0,chilis
+2023-02-12,mozzarella sticks Chili's,0.0,chilis
+2023-02-19,mozzarella sticks Chili's,0.0,chilis
+2023-02-26,mozzarella sticks Chili's,0.0,chilis
+2023-03-05,mozzarella sticks Chili's,0.0,chilis
+2023-03-12,mozzarella sticks Chili's,0.0,chilis
+2023-03-19,mozzarella sticks Chili's,0.0,chilis
+2023-03-26,mozzarella sticks Chili's,0.0,chilis
+2023-04-02,mozzarella sticks Chili's,0.0,chilis
+2023-04-09,mozzarella sticks Chili's,0.0,chilis
+2023-04-16,mozzarella sticks Chili's,0.0,chilis
+2023-04-23,mozzarella sticks Chili's,0.0,chilis
+2023-04-30,mozzarella sticks Chili's,0.0,chilis
+2023-05-07,mozzarella sticks Chili's,0.0,chilis
+2023-05-14,mozzarella sticks Chili's,0.0,chilis
+2023-05-21,mozzarella sticks Chili's,0.0,chilis
+2023-05-28,mozzarella sticks Chili's,0.0,chilis
+2023-06-04,mozzarella sticks Chili's,0.0,chilis
+2023-06-11,mozzarella sticks Chili's,0.0,chilis
+2023-06-18,mozzarella sticks Chili's,0.0,chilis
+2023-06-25,mozzarella sticks Chili's,0.0,chilis
+2023-07-02,mozzarella sticks Chili's,0.0,chilis
+2023-07-09,mozzarella sticks Chili's,0.0,chilis
+2023-07-16,mozzarella sticks Chili's,0.0,chilis
+2023-07-23,mozzarella sticks Chili's,0.0,chilis
+2023-07-30,mozzarella sticks Chili's,0.0,chilis
+2023-08-06,mozzarella sticks Chili's,0.0,chilis
+2023-08-13,mozzarella sticks Chili's,0.0,chilis
+2023-08-20,mozzarella sticks Chili's,0.0,chilis
+2023-08-27,mozzarella sticks Chili's,0.0,chilis
+2023-09-03,mozzarella sticks Chili's,0.0,chilis
+2023-09-10,mozzarella sticks Chili's,0.0,chilis
+2023-09-17,mozzarella sticks Chili's,0.0,chilis
+2023-09-24,mozzarella sticks Chili's,0.0,chilis
+2023-10-01,mozzarella sticks Chili's,0.0,chilis
+2023-10-08,mozzarella sticks Chili's,0.0,chilis
+2023-10-15,mozzarella sticks Chili's,0.0,chilis
+2023-10-22,mozzarella sticks Chili's,0.0,chilis
+2023-10-29,mozzarella sticks Chili's,0.0,chilis
+2023-11-05,mozzarella sticks Chili's,0.0,chilis
+2023-11-12,mozzarella sticks Chili's,0.0,chilis
+2023-11-19,mozzarella sticks Chili's,0.0,chilis
+2023-11-26,mozzarella sticks Chili's,0.0,chilis
+2023-12-03,mozzarella sticks Chili's,0.0,chilis
+2023-12-10,mozzarella sticks Chili's,0.0,chilis
+2023-12-17,mozzarella sticks Chili's,0.0,chilis
+2023-12-24,mozzarella sticks Chili's,0.0,chilis
+2023-12-31,mozzarella sticks Chili's,0.0,chilis
+2024-01-07,mozzarella sticks Chili's,0.0,chilis
+2024-01-14,mozzarella sticks Chili's,0.0,chilis
+2024-01-21,mozzarella sticks Chili's,0.0,chilis
+2024-01-28,mozzarella sticks Chili's,0.0,chilis
+2024-02-04,mozzarella sticks Chili's,0.0,chilis
+2024-02-11,mozzarella sticks Chili's,0.0,chilis
+2024-02-18,mozzarella sticks Chili's,0.0,chilis
+2024-02-25,mozzarella sticks Chili's,0.0,chilis
+2024-03-03,mozzarella sticks Chili's,0.0,chilis
+2024-03-10,mozzarella sticks Chili's,0.0,chilis
+2024-03-17,mozzarella sticks Chili's,0.0,chilis
+2024-03-24,mozzarella sticks Chili's,0.0,chilis
+2024-03-31,mozzarella sticks Chili's,0.0,chilis
+2024-04-07,mozzarella sticks Chili's,0.0,chilis
+2024-04-14,mozzarella sticks Chili's,0.0,chilis
+2024-04-21,mozzarella sticks Chili's,0.0,chilis
+2024-04-28,mozzarella sticks Chili's,0.0,chilis
+2024-05-05,mozzarella sticks Chili's,0.0,chilis
+2024-05-12,mozzarella sticks Chili's,0.0,chilis
+2024-05-19,mozzarella sticks Chili's,0.0,chilis
+2024-05-26,mozzarella sticks Chili's,0.0,chilis
+2024-06-02,mozzarella sticks Chili's,0.0,chilis
+2024-06-09,mozzarella sticks Chili's,0.0,chilis
+2024-06-16,mozzarella sticks Chili's,0.0,chilis
+2024-06-23,mozzarella sticks Chili's,0.0,chilis
+2024-06-30,mozzarella sticks Chili's,0.0,chilis
+2024-07-07,mozzarella sticks Chili's,0.0,chilis
+2024-07-14,mozzarella sticks Chili's,0.0,chilis
+2024-07-21,mozzarella sticks Chili's,0.0,chilis
+2024-07-28,mozzarella sticks Chili's,0.0,chilis
+2024-08-04,mozzarella sticks Chili's,0.0,chilis
+2024-08-11,mozzarella sticks Chili's,1.0,chilis
+2024-08-18,mozzarella sticks Chili's,1.0,chilis
+2024-08-25,mozzarella sticks Chili's,1.0,chilis
+2024-09-01,mozzarella sticks Chili's,0.0,chilis
+2024-09-08,mozzarella sticks Chili's,0.0,chilis
+2024-09-15,mozzarella sticks Chili's,0.0,chilis
+2024-09-22,mozzarella sticks Chili's,0.0,chilis
+2024-09-29,mozzarella sticks Chili's,0.0,chilis
+2024-10-06,mozzarella sticks Chili's,1.0,chilis
+2024-10-13,mozzarella sticks Chili's,1.0,chilis
+2024-10-20,mozzarella sticks Chili's,0.0,chilis
+2024-10-27,mozzarella sticks Chili's,1.0,chilis
+2024-11-03,mozzarella sticks Chili's,1.0,chilis
+2024-11-10,mozzarella sticks Chili's,1.0,chilis
+2024-11-17,mozzarella sticks Chili's,1.0,chilis
+2024-11-24,mozzarella sticks Chili's,0.0,chilis
+2024-12-01,mozzarella sticks Chili's,1.0,chilis
+2024-12-08,mozzarella sticks Chili's,0.0,chilis
+2024-12-15,mozzarella sticks Chili's,0.0,chilis
+2024-12-22,mozzarella sticks Chili's,0.0,chilis
+2024-12-29,mozzarella sticks Chili's,0.0,chilis
+2025-01-05,mozzarella sticks Chili's,0.0,chilis
+2025-01-12,mozzarella sticks Chili's,0.0,chilis
+2025-01-19,mozzarella sticks Chili's,0.0,chilis
+2025-01-26,mozzarella sticks Chili's,0.0,chilis
+2025-02-02,mozzarella sticks Chili's,0.0,chilis
+2025-02-09,mozzarella sticks Chili's,0.0,chilis
+2025-02-16,mozzarella sticks Chili's,0.0,chilis
+2025-02-23,mozzarella sticks Chili's,0.0,chilis
+2025-03-02,mozzarella sticks Chili's,0.0,chilis
+2025-03-09,mozzarella sticks Chili's,0.0,chilis
+2025-03-16,mozzarella sticks Chili's,0.0,chilis
+2025-03-23,mozzarella sticks Chili's,0.0,chilis
+2025-03-30,mozzarella sticks Chili's,0.0,chilis
+2025-04-06,mozzarella sticks Chili's,0.0,chilis
+2025-04-13,mozzarella sticks Chili's,0.0,chilis
+2025-04-20,mozzarella sticks Chili's,0.0,chilis
+2025-04-27,mozzarella sticks Chili's,0.0,chilis
+2025-05-04,mozzarella sticks Chili's,0.0,chilis
+2025-05-11,mozzarella sticks Chili's,0.0,chilis
+2025-05-18,mozzarella sticks Chili's,0.0,chilis
+2025-05-25,mozzarella sticks Chili's,1.0,chilis
+2025-06-01,mozzarella sticks Chili's,0.0,chilis
+2025-06-08,mozzarella sticks Chili's,0.0,chilis
+2025-06-15,mozzarella sticks Chili's,0.0,chilis
+2025-06-22,mozzarella sticks Chili's,0.0,chilis
+2025-06-29,mozzarella sticks Chili's,0.0,chilis
+2025-07-06,mozzarella sticks Chili's,0.0,chilis
+2025-07-13,mozzarella sticks Chili's,0.0,chilis
+2025-07-20,mozzarella sticks Chili's,1.0,chilis
+2025-07-27,mozzarella sticks Chili's,0.0,chilis
+2025-08-03,mozzarella sticks Chili's,1.0,chilis
+2025-08-10,mozzarella sticks Chili's,0.0,chilis
+2025-08-17,mozzarella sticks Chili's,1.0,chilis
+2025-08-24,mozzarella sticks Chili's,0.0,chilis
+2025-08-31,mozzarella sticks Chili's,0.0,chilis
+2025-09-07,mozzarella sticks Chili's,0.0,chilis
+2025-09-14,mozzarella sticks Chili's,0.0,chilis
+2025-09-21,mozzarella sticks Chili's,0.0,chilis
+2025-09-28,mozzarella sticks Chili's,0.0,chilis
+2025-10-05,mozzarella sticks Chili's,0.0,chilis
+2025-10-12,mozzarella sticks Chili's,0.0,chilis
+2025-10-19,mozzarella sticks Chili's,0.0,chilis
+2025-10-26,mozzarella sticks Chili's,0.0,chilis
+2025-11-02,mozzarella sticks Chili's,0.0,chilis
+2025-11-09,mozzarella sticks Chili's,0.0,chilis
+2025-11-16,mozzarella sticks Chili's,0.0,chilis
+2025-11-23,mozzarella sticks Chili's,0.0,chilis
+2025-11-30,mozzarella sticks Chili's,0.0,chilis
+2025-12-07,mozzarella sticks Chili's,0.0,chilis
+2025-12-14,mozzarella sticks Chili's,0.0,chilis
+2025-12-21,mozzarella sticks Chili's,0.0,chilis
+2025-12-28,mozzarella sticks Chili's,0.0,chilis
+2026-01-04,mozzarella sticks Chili's,0.0,chilis
+2026-01-11,mozzarella sticks Chili's,0.0,chilis
+2026-01-18,mozzarella sticks Chili's,0.0,chilis
+2026-01-25,mozzarella sticks Chili's,0.0,chilis
+2026-02-01,mozzarella sticks Chili's,0.0,chilis
+2026-02-08,mozzarella sticks Chili's,0.0,chilis
+2026-02-15,mozzarella sticks Chili's,0.0,chilis
+2026-02-22,mozzarella sticks Chili's,0.0,chilis
+2026-03-01,mozzarella sticks Chili's,0.0,chilis
+2026-03-08,mozzarella sticks Chili's,0.0,chilis
+2026-03-15,mozzarella sticks Chili's,0.0,chilis
+2026-03-22,mozzarella sticks Chili's,0.0,chilis
+2026-03-29,mozzarella sticks Chili's,0.0,chilis
+2026-04-05,mozzarella sticks Chili's,0.0,chilis
+2026-04-12,mozzarella sticks Chili's,0.0,chilis
+2019-12-29,Chili's TikTok,0.0,chilis
+2020-01-05,Chili's TikTok,0.0,chilis
+2020-01-12,Chili's TikTok,0.0,chilis
+2020-01-19,Chili's TikTok,0.0,chilis
+2020-01-26,Chili's TikTok,0.0,chilis
+2020-02-02,Chili's TikTok,0.0,chilis
+2020-02-09,Chili's TikTok,0.0,chilis
+2020-02-16,Chili's TikTok,0.0,chilis
+2020-02-23,Chili's TikTok,0.0,chilis
+2020-03-01,Chili's TikTok,0.0,chilis
+2020-03-08,Chili's TikTok,0.0,chilis
+2020-03-15,Chili's TikTok,0.0,chilis
+2020-03-22,Chili's TikTok,0.0,chilis
+2020-03-29,Chili's TikTok,0.0,chilis
+2020-04-05,Chili's TikTok,0.0,chilis
+2020-04-12,Chili's TikTok,0.0,chilis
+2020-04-19,Chili's TikTok,0.0,chilis
+2020-04-26,Chili's TikTok,0.0,chilis
+2020-05-03,Chili's TikTok,0.0,chilis
+2020-05-10,Chili's TikTok,0.0,chilis
+2020-05-17,Chili's TikTok,0.0,chilis
+2020-05-24,Chili's TikTok,0.0,chilis
+2020-05-31,Chili's TikTok,0.0,chilis
+2020-06-07,Chili's TikTok,0.0,chilis
+2020-06-14,Chili's TikTok,0.0,chilis
+2020-06-21,Chili's TikTok,0.0,chilis
+2020-06-28,Chili's TikTok,0.0,chilis
+2020-07-05,Chili's TikTok,0.0,chilis
+2020-07-12,Chili's TikTok,0.0,chilis
+2020-07-19,Chili's TikTok,0.0,chilis
+2020-07-26,Chili's TikTok,0.0,chilis
+2020-08-02,Chili's TikTok,0.0,chilis
+2020-08-09,Chili's TikTok,0.0,chilis
+2020-08-16,Chili's TikTok,0.0,chilis
+2020-08-23,Chili's TikTok,0.0,chilis
+2020-08-30,Chili's TikTok,0.0,chilis
+2020-09-06,Chili's TikTok,0.0,chilis
+2020-09-13,Chili's TikTok,0.0,chilis
+2020-09-20,Chili's TikTok,0.0,chilis
+2020-09-27,Chili's TikTok,0.0,chilis
+2020-10-04,Chili's TikTok,0.0,chilis
+2020-10-11,Chili's TikTok,0.0,chilis
+2020-10-18,Chili's TikTok,0.0,chilis
+2020-10-25,Chili's TikTok,0.0,chilis
+2020-11-01,Chili's TikTok,0.0,chilis
+2020-11-08,Chili's TikTok,0.0,chilis
+2020-11-15,Chili's TikTok,0.0,chilis
+2020-11-22,Chili's TikTok,0.0,chilis
+2020-11-29,Chili's TikTok,0.0,chilis
+2020-12-06,Chili's TikTok,0.0,chilis
+2020-12-13,Chili's TikTok,0.0,chilis
+2020-12-20,Chili's TikTok,0.0,chilis
+2020-12-27,Chili's TikTok,0.0,chilis
+2021-01-03,Chili's TikTok,0.0,chilis
+2021-01-10,Chili's TikTok,0.0,chilis
+2021-01-17,Chili's TikTok,0.0,chilis
+2021-01-24,Chili's TikTok,0.0,chilis
+2021-01-31,Chili's TikTok,0.0,chilis
+2021-02-07,Chili's TikTok,0.0,chilis
+2021-02-14,Chili's TikTok,0.0,chilis
+2021-02-21,Chili's TikTok,0.0,chilis
+2021-02-28,Chili's TikTok,0.0,chilis
+2021-03-07,Chili's TikTok,0.0,chilis
+2021-03-14,Chili's TikTok,0.0,chilis
+2021-03-21,Chili's TikTok,0.0,chilis
+2021-03-28,Chili's TikTok,0.0,chilis
+2021-04-04,Chili's TikTok,0.0,chilis
+2021-04-11,Chili's TikTok,0.0,chilis
+2021-04-18,Chili's TikTok,0.0,chilis
+2021-04-25,Chili's TikTok,0.0,chilis
+2021-05-02,Chili's TikTok,0.0,chilis
+2021-05-09,Chili's TikTok,0.0,chilis
+2021-05-16,Chili's TikTok,0.0,chilis
+2021-05-23,Chili's TikTok,0.0,chilis
+2021-05-30,Chili's TikTok,0.0,chilis
+2021-06-06,Chili's TikTok,0.0,chilis
+2021-06-13,Chili's TikTok,0.0,chilis
+2021-06-20,Chili's TikTok,0.0,chilis
+2021-06-27,Chili's TikTok,0.0,chilis
+2021-07-04,Chili's TikTok,0.0,chilis
+2021-07-11,Chili's TikTok,0.0,chilis
+2021-07-18,Chili's TikTok,0.0,chilis
+2021-07-25,Chili's TikTok,0.0,chilis
+2021-08-01,Chili's TikTok,0.0,chilis
+2021-08-08,Chili's TikTok,0.0,chilis
+2021-08-15,Chili's TikTok,0.0,chilis
+2021-08-22,Chili's TikTok,0.0,chilis
+2021-08-29,Chili's TikTok,0.0,chilis
+2021-09-05,Chili's TikTok,0.0,chilis
+2021-09-12,Chili's TikTok,0.0,chilis
+2021-09-19,Chili's TikTok,0.0,chilis
+2021-09-26,Chili's TikTok,0.0,chilis
+2021-10-03,Chili's TikTok,0.0,chilis
+2021-10-10,Chili's TikTok,0.0,chilis
+2021-10-17,Chili's TikTok,0.0,chilis
+2021-10-24,Chili's TikTok,0.0,chilis
+2021-10-31,Chili's TikTok,0.0,chilis
+2021-11-07,Chili's TikTok,0.0,chilis
+2021-11-14,Chili's TikTok,0.0,chilis
+2021-11-21,Chili's TikTok,0.0,chilis
+2021-11-28,Chili's TikTok,0.0,chilis
+2021-12-05,Chili's TikTok,0.0,chilis
+2021-12-12,Chili's TikTok,0.0,chilis
+2021-12-19,Chili's TikTok,0.0,chilis
+2021-12-26,Chili's TikTok,0.0,chilis
+2022-01-02,Chili's TikTok,0.0,chilis
+2022-01-09,Chili's TikTok,0.0,chilis
+2022-01-16,Chili's TikTok,0.0,chilis
+2022-01-23,Chili's TikTok,0.0,chilis
+2022-01-30,Chili's TikTok,0.0,chilis
+2022-02-06,Chili's TikTok,0.0,chilis
+2022-02-13,Chili's TikTok,0.0,chilis
+2022-02-20,Chili's TikTok,0.0,chilis
+2022-02-27,Chili's TikTok,0.0,chilis
+2022-03-06,Chili's TikTok,0.0,chilis
+2022-03-13,Chili's TikTok,0.0,chilis
+2022-03-20,Chili's TikTok,0.0,chilis
+2022-03-27,Chili's TikTok,0.0,chilis
+2022-04-03,Chili's TikTok,0.0,chilis
+2022-04-10,Chili's TikTok,0.0,chilis
+2022-04-17,Chili's TikTok,0.0,chilis
+2022-04-24,Chili's TikTok,0.0,chilis
+2022-05-01,Chili's TikTok,0.0,chilis
+2022-05-08,Chili's TikTok,0.0,chilis
+2022-05-15,Chili's TikTok,0.0,chilis
+2022-05-22,Chili's TikTok,0.0,chilis
+2022-05-29,Chili's TikTok,0.0,chilis
+2022-06-05,Chili's TikTok,0.0,chilis
+2022-06-12,Chili's TikTok,0.0,chilis
+2022-06-19,Chili's TikTok,0.0,chilis
+2022-06-26,Chili's TikTok,0.0,chilis
+2022-07-03,Chili's TikTok,0.0,chilis
+2022-07-10,Chili's TikTok,0.0,chilis
+2022-07-17,Chili's TikTok,0.0,chilis
+2022-07-24,Chili's TikTok,0.0,chilis
+2022-07-31,Chili's TikTok,0.0,chilis
+2022-08-07,Chili's TikTok,0.0,chilis
+2022-08-14,Chili's TikTok,0.0,chilis
+2022-08-21,Chili's TikTok,0.0,chilis
+2022-08-28,Chili's TikTok,0.0,chilis
+2022-09-04,Chili's TikTok,0.0,chilis
+2022-09-11,Chili's TikTok,0.0,chilis
+2022-09-18,Chili's TikTok,0.0,chilis
+2022-09-25,Chili's TikTok,0.0,chilis
+2022-10-02,Chili's TikTok,0.0,chilis
+2022-10-09,Chili's TikTok,0.0,chilis
+2022-10-16,Chili's TikTok,0.0,chilis
+2022-10-23,Chili's TikTok,0.0,chilis
+2022-10-30,Chili's TikTok,0.0,chilis
+2022-11-06,Chili's TikTok,0.0,chilis
+2022-11-13,Chili's TikTok,0.0,chilis
+2022-11-20,Chili's TikTok,0.0,chilis
+2022-11-27,Chili's TikTok,0.0,chilis
+2022-12-04,Chili's TikTok,0.0,chilis
+2022-12-11,Chili's TikTok,0.0,chilis
+2022-12-18,Chili's TikTok,0.0,chilis
+2022-12-25,Chili's TikTok,0.0,chilis
+2023-01-01,Chili's TikTok,0.0,chilis
+2023-01-08,Chili's TikTok,0.0,chilis
+2023-01-15,Chili's TikTok,0.0,chilis
+2023-01-22,Chili's TikTok,0.0,chilis
+2023-01-29,Chili's TikTok,0.0,chilis
+2023-02-05,Chili's TikTok,0.0,chilis
+2023-02-12,Chili's TikTok,0.0,chilis
+2023-02-19,Chili's TikTok,0.0,chilis
+2023-02-26,Chili's TikTok,0.0,chilis
+2023-03-05,Chili's TikTok,0.0,chilis
+2023-03-12,Chili's TikTok,0.0,chilis
+2023-03-19,Chili's TikTok,0.0,chilis
+2023-03-26,Chili's TikTok,0.0,chilis
+2023-04-02,Chili's TikTok,0.0,chilis
+2023-04-09,Chili's TikTok,0.0,chilis
+2023-04-16,Chili's TikTok,0.0,chilis
+2023-04-23,Chili's TikTok,0.0,chilis
+2023-04-30,Chili's TikTok,0.0,chilis
+2023-05-07,Chili's TikTok,0.0,chilis
+2023-05-14,Chili's TikTok,0.0,chilis
+2023-05-21,Chili's TikTok,0.0,chilis
+2023-05-28,Chili's TikTok,0.0,chilis
+2023-06-04,Chili's TikTok,0.0,chilis
+2023-06-11,Chili's TikTok,0.0,chilis
+2023-06-18,Chili's TikTok,0.0,chilis
+2023-06-25,Chili's TikTok,0.0,chilis
+2023-07-02,Chili's TikTok,0.0,chilis
+2023-07-09,Chili's TikTok,0.0,chilis
+2023-07-16,Chili's TikTok,0.0,chilis
+2023-07-23,Chili's TikTok,0.0,chilis
+2023-07-30,Chili's TikTok,0.0,chilis
+2023-08-06,Chili's TikTok,0.0,chilis
+2023-08-13,Chili's TikTok,0.0,chilis
+2023-08-20,Chili's TikTok,0.0,chilis
+2023-08-27,Chili's TikTok,0.0,chilis
+2023-09-03,Chili's TikTok,0.0,chilis
+2023-09-10,Chili's TikTok,0.0,chilis
+2023-09-17,Chili's TikTok,0.0,chilis
+2023-09-24,Chili's TikTok,0.0,chilis
+2023-10-01,Chili's TikTok,0.0,chilis
+2023-10-08,Chili's TikTok,0.0,chilis
+2023-10-15,Chili's TikTok,0.0,chilis
+2023-10-22,Chili's TikTok,0.0,chilis
+2023-10-29,Chili's TikTok,0.0,chilis
+2023-11-05,Chili's TikTok,0.0,chilis
+2023-11-12,Chili's TikTok,0.0,chilis
+2023-11-19,Chili's TikTok,0.0,chilis
+2023-11-26,Chili's TikTok,0.0,chilis
+2023-12-03,Chili's TikTok,0.0,chilis
+2023-12-10,Chili's TikTok,0.0,chilis
+2023-12-17,Chili's TikTok,0.0,chilis
+2023-12-24,Chili's TikTok,0.0,chilis
+2023-12-31,Chili's TikTok,0.0,chilis
+2024-01-07,Chili's TikTok,0.0,chilis
+2024-01-14,Chili's TikTok,0.0,chilis
+2024-01-21,Chili's TikTok,0.0,chilis
+2024-01-28,Chili's TikTok,0.0,chilis
+2024-02-04,Chili's TikTok,0.0,chilis
+2024-02-11,Chili's TikTok,0.0,chilis
+2024-02-18,Chili's TikTok,0.0,chilis
+2024-02-25,Chili's TikTok,0.0,chilis
+2024-03-03,Chili's TikTok,0.0,chilis
+2024-03-10,Chili's TikTok,0.0,chilis
+2024-03-17,Chili's TikTok,0.0,chilis
+2024-03-24,Chili's TikTok,0.0,chilis
+2024-03-31,Chili's TikTok,0.0,chilis
+2024-04-07,Chili's TikTok,0.0,chilis
+2024-04-14,Chili's TikTok,0.0,chilis
+2024-04-21,Chili's TikTok,0.0,chilis
+2024-04-28,Chili's TikTok,0.0,chilis
+2024-05-05,Chili's TikTok,0.0,chilis
+2024-05-12,Chili's TikTok,0.0,chilis
+2024-05-19,Chili's TikTok,0.0,chilis
+2024-05-26,Chili's TikTok,0.0,chilis
+2024-06-02,Chili's TikTok,0.0,chilis
+2024-06-09,Chili's TikTok,0.0,chilis
+2024-06-16,Chili's TikTok,0.0,chilis
+2024-06-23,Chili's TikTok,0.0,chilis
+2024-06-30,Chili's TikTok,0.0,chilis
+2024-07-07,Chili's TikTok,0.0,chilis
+2024-07-14,Chili's TikTok,0.0,chilis
+2024-07-21,Chili's TikTok,0.0,chilis
+2024-07-28,Chili's TikTok,0.0,chilis
+2024-08-04,Chili's TikTok,0.0,chilis
+2024-08-11,Chili's TikTok,0.0,chilis
+2024-08-18,Chili's TikTok,0.0,chilis
+2024-08-25,Chili's TikTok,0.0,chilis
+2024-09-01,Chili's TikTok,0.0,chilis
+2024-09-08,Chili's TikTok,0.0,chilis
+2024-09-15,Chili's TikTok,0.0,chilis
+2024-09-22,Chili's TikTok,0.0,chilis
+2024-09-29,Chili's TikTok,0.0,chilis
+2024-10-06,Chili's TikTok,0.0,chilis
+2024-10-13,Chili's TikTok,0.0,chilis
+2024-10-20,Chili's TikTok,0.0,chilis
+2024-10-27,Chili's TikTok,0.0,chilis
+2024-11-03,Chili's TikTok,0.0,chilis
+2024-11-10,Chili's TikTok,0.0,chilis
+2024-11-17,Chili's TikTok,0.0,chilis
+2024-11-24,Chili's TikTok,0.0,chilis
+2024-12-01,Chili's TikTok,0.0,chilis
+2024-12-08,Chili's TikTok,0.0,chilis
+2024-12-15,Chili's TikTok,0.0,chilis
+2024-12-22,Chili's TikTok,0.0,chilis
+2024-12-29,Chili's TikTok,0.0,chilis
+2025-01-05,Chili's TikTok,0.0,chilis
+2025-01-12,Chili's TikTok,0.0,chilis
+2025-01-19,Chili's TikTok,0.0,chilis
+2025-01-26,Chili's TikTok,0.0,chilis
+2025-02-02,Chili's TikTok,0.0,chilis
+2025-02-09,Chili's TikTok,0.0,chilis
+2025-02-16,Chili's TikTok,0.0,chilis
+2025-02-23,Chili's TikTok,0.0,chilis
+2025-03-02,Chili's TikTok,0.0,chilis
+2025-03-09,Chili's TikTok,0.0,chilis
+2025-03-16,Chili's TikTok,0.0,chilis
+2025-03-23,Chili's TikTok,0.0,chilis
+2025-03-30,Chili's TikTok,0.0,chilis
+2025-04-06,Chili's TikTok,0.0,chilis
+2025-04-13,Chili's TikTok,0.0,chilis
+2025-04-20,Chili's TikTok,0.0,chilis
+2025-04-27,Chili's TikTok,0.0,chilis
+2025-05-04,Chili's TikTok,0.0,chilis
+2025-05-11,Chili's TikTok,0.0,chilis
+2025-05-18,Chili's TikTok,0.0,chilis
+2025-05-25,Chili's TikTok,0.0,chilis
+2025-06-01,Chili's TikTok,0.0,chilis
+2025-06-08,Chili's TikTok,0.0,chilis
+2025-06-15,Chili's TikTok,0.0,chilis
+2025-06-22,Chili's TikTok,0.0,chilis
+2025-06-29,Chili's TikTok,0.0,chilis
+2025-07-06,Chili's TikTok,0.0,chilis
+2025-07-13,Chili's TikTok,0.0,chilis
+2025-07-20,Chili's TikTok,0.0,chilis
+2025-07-27,Chili's TikTok,0.0,chilis
+2025-08-03,Chili's TikTok,0.0,chilis
+2025-08-10,Chili's TikTok,0.0,chilis
+2025-08-17,Chili's TikTok,0.0,chilis
+2025-08-24,Chili's TikTok,0.0,chilis
+2025-08-31,Chili's TikTok,0.0,chilis
+2025-09-07,Chili's TikTok,0.0,chilis
+2025-09-14,Chili's TikTok,0.0,chilis
+2025-09-21,Chili's TikTok,0.0,chilis
+2025-09-28,Chili's TikTok,0.0,chilis
+2025-10-05,Chili's TikTok,0.0,chilis
+2025-10-12,Chili's TikTok,0.0,chilis
+2025-10-19,Chili's TikTok,0.0,chilis
+2025-10-26,Chili's TikTok,0.0,chilis
+2025-11-02,Chili's TikTok,0.0,chilis
+2025-11-09,Chili's TikTok,0.0,chilis
+2025-11-16,Chili's TikTok,0.0,chilis
+2025-11-23,Chili's TikTok,0.0,chilis
+2025-11-30,Chili's TikTok,0.0,chilis
+2025-12-07,Chili's TikTok,0.0,chilis
+2025-12-14,Chili's TikTok,0.0,chilis
+2025-12-21,Chili's TikTok,0.0,chilis
+2025-12-28,Chili's TikTok,0.0,chilis
+2026-01-04,Chili's TikTok,0.0,chilis
+2026-01-11,Chili's TikTok,0.0,chilis
+2026-01-18,Chili's TikTok,0.0,chilis
+2026-01-25,Chili's TikTok,0.0,chilis
+2026-02-01,Chili's TikTok,0.0,chilis
+2026-02-08,Chili's TikTok,0.0,chilis
+2026-02-15,Chili's TikTok,0.0,chilis
+2026-02-22,Chili's TikTok,0.0,chilis
+2026-03-01,Chili's TikTok,0.0,chilis
+2026-03-08,Chili's TikTok,0.0,chilis
+2026-03-15,Chili's TikTok,0.0,chilis
+2026-03-22,Chili's TikTok,0.0,chilis
+2026-03-29,Chili's TikTok,0.0,chilis
+2026-04-05,Chili's TikTok,0.0,chilis
+2026-04-12,Chili's TikTok,0.0,chilis

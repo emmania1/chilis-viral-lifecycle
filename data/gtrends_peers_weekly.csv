@@ -1,0 +1,1317 @@
+date,term,value,batch
+2019-12-29,Chili's,15.15,peers
+2020-01-05,Chili's,13.63,peers
+2020-01-12,Chili's,13.63,peers
+2020-01-19,Chili's,13.63,peers
+2020-01-26,Chili's,12.12,peers
+2020-02-02,Chili's,12.12,peers
+2020-02-09,Chili's,13.63,peers
+2020-02-16,Chili's,13.63,peers
+2020-02-23,Chili's,13.63,peers
+2020-03-01,Chili's,13.63,peers
+2020-03-08,Chili's,12.12,peers
+2020-03-15,Chili's,9.09,peers
+2020-03-22,Chili's,9.09,peers
+2020-03-29,Chili's,7.57,peers
+2020-04-05,Chili's,9.09,peers
+2020-04-12,Chili's,10.6,peers
+2020-04-19,Chili's,12.12,peers
+2020-04-26,Chili's,15.15,peers
+2020-05-03,Chili's,21.21,peers
+2020-05-10,Chili's,24.24,peers
+2020-05-17,Chili's,19.69,peers
+2020-05-24,Chili's,19.69,peers
+2020-05-31,Chili's,19.69,peers
+2020-06-07,Chili's,19.69,peers
+2020-06-14,Chili's,19.69,peers
+2020-06-21,Chili's,21.21,peers
+2020-06-28,Chili's,19.69,peers
+2020-07-05,Chili's,18.18,peers
+2020-07-12,Chili's,18.18,peers
+2020-07-19,Chili's,16.66,peers
+2020-07-26,Chili's,16.66,peers
+2020-08-02,Chili's,16.66,peers
+2020-08-09,Chili's,16.66,peers
+2020-08-16,Chili's,15.15,peers
+2020-08-23,Chili's,15.15,peers
+2020-08-30,Chili's,16.66,peers
+2020-09-06,Chili's,16.66,peers
+2020-09-13,Chili's,15.15,peers
+2020-09-20,Chili's,15.15,peers
+2020-09-27,Chili's,18.18,peers
+2020-10-04,Chili's,18.18,peers
+2020-10-11,Chili's,18.18,peers
+2020-10-18,Chili's,18.18,peers
+2020-10-25,Chili's,16.66,peers
+2020-11-01,Chili's,12.12,peers
+2020-11-08,Chili's,16.66,peers
+2020-11-15,Chili's,13.63,peers
+2020-11-22,Chili's,12.12,peers
+2020-11-29,Chili's,12.12,peers
+2020-12-06,Chili's,13.63,peers
+2020-12-13,Chili's,13.63,peers
+2020-12-20,Chili's,13.63,peers
+2020-12-27,Chili's,16.66,peers
+2021-01-03,Chili's,16.66,peers
+2021-01-10,Chili's,18.18,peers
+2021-01-17,Chili's,18.18,peers
+2021-01-24,Chili's,18.18,peers
+2021-01-31,Chili's,18.18,peers
+2021-02-07,Chili's,16.66,peers
+2021-02-14,Chili's,19.69,peers
+2021-02-21,Chili's,18.18,peers
+2021-02-28,Chili's,18.18,peers
+2021-03-07,Chili's,18.18,peers
+2021-03-14,Chili's,21.21,peers
+2021-03-21,Chili's,21.21,peers
+2021-03-28,Chili's,19.69,peers
+2021-04-04,Chili's,18.18,peers
+2021-04-11,Chili's,40.9,peers
+2021-04-18,Chili's,21.21,peers
+2021-04-25,Chili's,19.69,peers
+2021-05-02,Chili's,19.69,peers
+2021-05-09,Chili's,19.69,peers
+2021-05-16,Chili's,18.18,peers
+2021-05-23,Chili's,18.18,peers
+2021-05-30,Chili's,18.18,peers
+2021-06-06,Chili's,18.18,peers
+2021-06-13,Chili's,18.18,peers
+2021-06-20,Chili's,18.18,peers
+2021-06-27,Chili's,16.66,peers
+2021-07-04,Chili's,16.66,peers
+2021-07-11,Chili's,16.66,peers
+2021-07-18,Chili's,16.66,peers
+2021-07-25,Chili's,16.66,peers
+2021-08-01,Chili's,15.15,peers
+2021-08-08,Chili's,16.66,peers
+2021-08-15,Chili's,15.15,peers
+2021-08-22,Chili's,15.15,peers
+2021-08-29,Chili's,13.63,peers
+2021-09-05,Chili's,15.15,peers
+2021-09-12,Chili's,13.63,peers
+2021-09-19,Chili's,13.63,peers
+2021-09-26,Chili's,12.12,peers
+2021-10-03,Chili's,13.63,peers
+2021-10-10,Chili's,13.63,peers
+2021-10-17,Chili's,12.12,peers
+2021-10-24,Chili's,12.12,peers
+2021-10-31,Chili's,12.12,peers
+2021-11-07,Chili's,15.15,peers
+2021-11-14,Chili's,12.12,peers
+2021-11-21,Chili's,10.6,peers
+2021-11-28,Chili's,10.6,peers
+2021-12-05,Chili's,12.12,peers
+2021-12-12,Chili's,12.12,peers
+2021-12-19,Chili's,13.63,peers
+2021-12-26,Chili's,15.32,peers
+2022-01-02,Chili's,14.3,peers
+2022-01-09,Chili's,13.28,peers
+2022-01-16,Chili's,12.26,peers
+2022-01-23,Chili's,12.26,peers
+2022-01-30,Chili's,13.28,peers
+2022-02-06,Chili's,15.32,peers
+2022-02-13,Chili's,16.34,peers
+2022-02-20,Chili's,17.36,peers
+2022-02-27,Chili's,15.32,peers
+2022-03-06,Chili's,15.32,peers
+2022-03-13,Chili's,16.34,peers
+2022-03-20,Chili's,15.32,peers
+2022-03-27,Chili's,14.3,peers
+2022-04-03,Chili's,14.3,peers
+2022-04-10,Chili's,14.3,peers
+2022-04-17,Chili's,15.32,peers
+2022-04-24,Chili's,15.32,peers
+2022-05-01,Chili's,15.32,peers
+2022-05-08,Chili's,16.34,peers
+2022-05-15,Chili's,14.3,peers
+2022-05-22,Chili's,15.32,peers
+2022-05-29,Chili's,15.32,peers
+2022-06-05,Chili's,17.36,peers
+2022-06-12,Chili's,15.32,peers
+2022-06-19,Chili's,16.34,peers
+2022-06-26,Chili's,16.34,peers
+2022-07-03,Chili's,16.34,peers
+2022-07-10,Chili's,16.34,peers
+2022-07-17,Chili's,15.32,peers
+2022-07-24,Chili's,16.34,peers
+2022-07-31,Chili's,15.32,peers
+2022-08-07,Chili's,15.32,peers
+2022-08-14,Chili's,15.32,peers
+2022-08-21,Chili's,15.32,peers
+2022-08-28,Chili's,14.3,peers
+2022-09-04,Chili's,15.32,peers
+2022-09-11,Chili's,13.28,peers
+2022-09-18,Chili's,12.26,peers
+2022-09-25,Chili's,13.28,peers
+2022-10-02,Chili's,14.3,peers
+2022-10-09,Chili's,14.3,peers
+2022-10-16,Chili's,14.3,peers
+2022-10-23,Chili's,14.3,peers
+2022-10-30,Chili's,14.3,peers
+2022-11-06,Chili's,16.34,peers
+2022-11-13,Chili's,12.26,peers
+2022-11-20,Chili's,11.24,peers
+2022-11-27,Chili's,11.24,peers
+2022-12-04,Chili's,12.26,peers
+2022-12-11,Chili's,13.28,peers
+2022-12-18,Chili's,15.32,peers
+2022-12-25,Chili's,16.34,peers
+2023-01-01,Chili's,15.32,peers
+2023-01-08,Chili's,13.28,peers
+2023-01-15,Chili's,15.32,peers
+2023-01-22,Chili's,14.3,peers
+2023-01-29,Chili's,14.3,peers
+2023-02-05,Chili's,14.3,peers
+2023-02-12,Chili's,15.32,peers
+2023-02-19,Chili's,16.34,peers
+2023-02-26,Chili's,16.34,peers
+2023-03-05,Chili's,17.36,peers
+2023-03-12,Chili's,17.36,peers
+2023-03-19,Chili's,16.34,peers
+2023-03-26,Chili's,16.34,peers
+2023-04-02,Chili's,14.3,peers
+2023-04-09,Chili's,14.3,peers
+2023-04-16,Chili's,13.28,peers
+2023-04-23,Chili's,13.28,peers
+2023-04-30,Chili's,14.3,peers
+2023-05-07,Chili's,13.28,peers
+2023-05-14,Chili's,14.3,peers
+2023-05-21,Chili's,14.3,peers
+2023-05-28,Chili's,14.3,peers
+2023-06-04,Chili's,14.3,peers
+2023-06-11,Chili's,14.3,peers
+2023-06-18,Chili's,14.3,peers
+2023-06-25,Chili's,13.28,peers
+2023-07-02,Chili's,14.3,peers
+2023-07-09,Chili's,14.3,peers
+2023-07-16,Chili's,13.28,peers
+2023-07-23,Chili's,13.28,peers
+2023-07-30,Chili's,13.28,peers
+2023-08-06,Chili's,13.28,peers
+2023-08-13,Chili's,12.26,peers
+2023-08-20,Chili's,10.21,peers
+2023-08-27,Chili's,10.21,peers
+2023-09-03,Chili's,10.21,peers
+2023-09-10,Chili's,10.21,peers
+2023-09-17,Chili's,11.24,peers
+2023-09-24,Chili's,12.26,peers
+2023-10-01,Chili's,12.26,peers
+2023-10-08,Chili's,14.3,peers
+2023-10-15,Chili's,13.28,peers
+2023-10-22,Chili's,13.28,peers
+2023-10-29,Chili's,13.28,peers
+2023-11-05,Chili's,16.34,peers
+2023-11-12,Chili's,13.28,peers
+2023-11-19,Chili's,11.24,peers
+2023-11-26,Chili's,11.24,peers
+2023-12-03,Chili's,12.26,peers
+2023-12-10,Chili's,11.24,peers
+2023-12-17,Chili's,11.24,peers
+2023-12-24,Chili's,12.26,peers
+2023-12-31,Chili's,13.0,peers
+2024-01-07,Chili's,11.0,peers
+2024-01-14,Chili's,12.0,peers
+2024-01-21,Chili's,12.0,peers
+2024-01-28,Chili's,11.0,peers
+2024-02-04,Chili's,11.0,peers
+2024-02-11,Chili's,12.0,peers
+2024-02-18,Chili's,13.0,peers
+2024-02-25,Chili's,13.0,peers
+2024-03-03,Chili's,13.0,peers
+2024-03-10,Chili's,14.0,peers
+2024-03-17,Chili's,12.0,peers
+2024-03-24,Chili's,13.0,peers
+2024-03-31,Chili's,12.0,peers
+2024-04-07,Chili's,11.0,peers
+2024-04-14,Chili's,11.0,peers
+2024-04-21,Chili's,12.0,peers
+2024-04-28,Chili's,15.0,peers
+2024-05-05,Chili's,20.0,peers
+2024-05-12,Chili's,31.0,peers
+2024-05-19,Chili's,22.0,peers
+2024-05-26,Chili's,17.0,peers
+2024-06-02,Chili's,15.0,peers
+2024-06-09,Chili's,13.0,peers
+2024-06-16,Chili's,15.0,peers
+2024-06-23,Chili's,13.0,peers
+2024-06-30,Chili's,14.0,peers
+2024-07-07,Chili's,14.0,peers
+2024-07-14,Chili's,14.0,peers
+2024-07-21,Chili's,14.0,peers
+2024-07-28,Chili's,14.0,peers
+2024-08-04,Chili's,14.0,peers
+2024-08-11,Chili's,16.0,peers
+2024-08-18,Chili's,15.0,peers
+2024-08-25,Chili's,13.0,peers
+2024-09-01,Chili's,14.0,peers
+2024-09-08,Chili's,13.0,peers
+2024-09-15,Chili's,14.0,peers
+2024-09-22,Chili's,15.0,peers
+2024-09-29,Chili's,17.0,peers
+2024-10-06,Chili's,19.0,peers
+2024-10-13,Chili's,18.0,peers
+2024-10-20,Chili's,18.0,peers
+2024-10-27,Chili's,18.0,peers
+2024-11-03,Chili's,17.0,peers
+2024-11-10,Chili's,23.0,peers
+2024-11-17,Chili's,17.0,peers
+2024-11-24,Chili's,16.0,peers
+2024-12-01,Chili's,14.0,peers
+2024-12-08,Chili's,15.0,peers
+2024-12-15,Chili's,17.0,peers
+2024-12-22,Chili's,18.0,peers
+2024-12-29,Chili's,20.0,peers
+2025-01-05,Chili's,17.0,peers
+2025-01-12,Chili's,16.0,peers
+2025-01-19,Chili's,17.0,peers
+2025-01-26,Chili's,19.0,peers
+2025-02-02,Chili's,17.0,peers
+2025-02-09,Chili's,15.0,peers
+2025-02-16,Chili's,17.0,peers
+2025-02-23,Chili's,17.0,peers
+2025-03-02,Chili's,17.0,peers
+2025-03-09,Chili's,18.0,peers
+2025-03-16,Chili's,17.0,peers
+2025-03-23,Chili's,17.0,peers
+2025-03-30,Chili's,16.0,peers
+2025-04-06,Chili's,15.0,peers
+2025-04-13,Chili's,15.0,peers
+2025-04-20,Chili's,16.0,peers
+2025-04-27,Chili's,15.0,peers
+2025-05-04,Chili's,16.0,peers
+2025-05-11,Chili's,17.0,peers
+2025-05-18,Chili's,17.0,peers
+2025-05-25,Chili's,18.0,peers
+2025-06-01,Chili's,16.0,peers
+2025-06-08,Chili's,15.0,peers
+2025-06-15,Chili's,15.0,peers
+2025-06-22,Chili's,14.0,peers
+2025-06-29,Chili's,16.0,peers
+2025-07-06,Chili's,15.0,peers
+2025-07-13,Chili's,17.0,peers
+2025-07-20,Chili's,17.0,peers
+2025-07-27,Chili's,18.0,peers
+2025-08-03,Chili's,16.0,peers
+2025-08-10,Chili's,15.0,peers
+2025-08-17,Chili's,14.0,peers
+2025-08-24,Chili's,13.0,peers
+2025-08-31,Chili's,14.0,peers
+2025-09-07,Chili's,12.0,peers
+2025-09-14,Chili's,13.0,peers
+2025-09-21,Chili's,14.0,peers
+2025-09-28,Chili's,16.0,peers
+2025-10-05,Chili's,15.0,peers
+2025-10-12,Chili's,15.0,peers
+2025-10-19,Chili's,15.0,peers
+2025-10-26,Chili's,14.0,peers
+2025-11-02,Chili's,16.0,peers
+2025-11-09,Chili's,22.0,peers
+2025-11-16,Chili's,19.0,peers
+2025-11-23,Chili's,16.0,peers
+2025-11-30,Chili's,14.0,peers
+2025-12-07,Chili's,14.0,peers
+2025-12-14,Chili's,14.0,peers
+2025-12-21,Chili's,16.0,peers
+2025-12-28,Chili's,19.0,peers
+2026-01-04,Chili's,16.0,peers
+2026-01-11,Chili's,16.0,peers
+2026-01-18,Chili's,15.0,peers
+2026-01-25,Chili's,15.0,peers
+2026-02-01,Chili's,15.0,peers
+2026-02-08,Chili's,15.0,peers
+2026-02-15,Chili's,16.0,peers
+2026-02-22,Chili's,15.0,peers
+2026-03-01,Chili's,15.0,peers
+2026-03-08,Chili's,16.0,peers
+2026-03-15,Chili's,15.0,peers
+2026-03-22,Chili's,15.0,peers
+2026-03-29,Chili's,14.0,peers
+2026-04-05,Chili's,14.0,peers
+2026-04-12,Chili's,13.0,peers
+2019-12-29,Applebee's,24.16,peers
+2020-01-05,Applebee's,21.14,peers
+2020-01-12,Applebee's,18.12,peers
+2020-01-19,Applebee's,18.12,peers
+2020-01-26,Applebee's,18.12,peers
+2020-02-02,Applebee's,18.12,peers
+2020-02-09,Applebee's,18.12,peers
+2020-02-16,Applebee's,16.61,peers
+2020-02-23,Applebee's,16.61,peers
+2020-03-01,Applebee's,16.61,peers
+2020-03-08,Applebee's,16.61,peers
+2020-03-15,Applebee's,13.59,peers
+2020-03-22,Applebee's,9.06,peers
+2020-03-29,Applebee's,9.06,peers
+2020-04-05,Applebee's,9.06,peers
+2020-04-12,Applebee's,10.57,peers
+2020-04-19,Applebee's,10.57,peers
+2020-04-26,Applebee's,12.08,peers
+2020-05-03,Applebee's,13.59,peers
+2020-05-10,Applebee's,15.1,peers
+2020-05-17,Applebee's,12.08,peers
+2020-05-24,Applebee's,13.59,peers
+2020-05-31,Applebee's,16.61,peers
+2020-06-07,Applebee's,18.12,peers
+2020-06-14,Applebee's,19.63,peers
+2020-06-21,Applebee's,19.63,peers
+2020-06-28,Applebee's,19.63,peers
+2020-07-05,Applebee's,21.14,peers
+2020-07-12,Applebee's,21.14,peers
+2020-07-19,Applebee's,21.14,peers
+2020-07-26,Applebee's,21.14,peers
+2020-08-02,Applebee's,19.63,peers
+2020-08-09,Applebee's,18.12,peers
+2020-08-16,Applebee's,18.12,peers
+2020-08-23,Applebee's,18.12,peers
+2020-08-30,Applebee's,18.12,peers
+2020-09-06,Applebee's,18.12,peers
+2020-09-13,Applebee's,16.61,peers
+2020-09-20,Applebee's,18.12,peers
+2020-09-27,Applebee's,19.63,peers
+2020-10-04,Applebee's,22.65,peers
+2020-10-11,Applebee's,24.16,peers
+2020-10-18,Applebee's,21.14,peers
+2020-10-25,Applebee's,19.63,peers
+2020-11-01,Applebee's,16.61,peers
+2020-11-08,Applebee's,24.16,peers
+2020-11-15,Applebee's,21.14,peers
+2020-11-22,Applebee's,18.12,peers
+2020-11-29,Applebee's,16.61,peers
+2020-12-06,Applebee's,19.63,peers
+2020-12-13,Applebee's,18.12,peers
+2020-12-20,Applebee's,19.63,peers
+2020-12-27,Applebee's,22.65,peers
+2021-01-03,Applebee's,19.63,peers
+2021-01-10,Applebee's,21.14,peers
+2021-01-17,Applebee's,21.14,peers
+2021-01-24,Applebee's,19.63,peers
+2021-01-31,Applebee's,19.63,peers
+2021-02-07,Applebee's,19.63,peers
+2021-02-14,Applebee's,25.67,peers
+2021-02-21,Applebee's,22.65,peers
+2021-02-28,Applebee's,24.16,peers
+2021-03-07,Applebee's,22.65,peers
+2021-03-14,Applebee's,28.68,peers
+2021-03-21,Applebee's,25.67,peers
+2021-03-28,Applebee's,25.67,peers
+2021-04-04,Applebee's,24.16,peers
+2021-04-11,Applebee's,25.67,peers
+2021-04-18,Applebee's,25.67,peers
+2021-04-25,Applebee's,24.16,peers
+2021-05-02,Applebee's,22.65,peers
+2021-05-09,Applebee's,24.16,peers
+2021-05-16,Applebee's,19.63,peers
+2021-05-23,Applebee's,19.63,peers
+2021-05-30,Applebee's,21.14,peers
+2021-06-06,Applebee's,21.14,peers
+2021-06-13,Applebee's,22.65,peers
+2021-06-20,Applebee's,24.16,peers
+2021-06-27,Applebee's,21.14,peers
+2021-07-04,Applebee's,22.65,peers
+2021-07-11,Applebee's,21.14,peers
+2021-07-18,Applebee's,21.14,peers
+2021-07-25,Applebee's,21.14,peers
+2021-08-01,Applebee's,21.14,peers
+2021-08-08,Applebee's,21.14,peers
+2021-08-15,Applebee's,19.63,peers
+2021-08-22,Applebee's,22.65,peers
+2021-08-29,Applebee's,24.16,peers
+2021-09-05,Applebee's,25.67,peers
+2021-09-12,Applebee's,24.16,peers
+2021-09-19,Applebee's,22.65,peers
+2021-09-26,Applebee's,19.63,peers
+2021-10-03,Applebee's,21.14,peers
+2021-10-10,Applebee's,21.14,peers
+2021-10-17,Applebee's,19.63,peers
+2021-10-24,Applebee's,18.12,peers
+2021-10-31,Applebee's,16.61,peers
+2021-11-07,Applebee's,21.14,peers
+2021-11-14,Applebee's,16.61,peers
+2021-11-21,Applebee's,18.12,peers
+2021-11-28,Applebee's,15.1,peers
+2021-12-05,Applebee's,16.61,peers
+2021-12-12,Applebee's,19.63,peers
+2021-12-19,Applebee's,25.67,peers
+2021-12-26,Applebee's,24.34,peers
+2022-01-02,Applebee's,18.25,peers
+2022-01-09,Applebee's,18.25,peers
+2022-01-16,Applebee's,17.24,peers
+2022-01-23,Applebee's,18.25,peers
+2022-01-30,Applebee's,20.28,peers
+2022-02-06,Applebee's,21.3,peers
+2022-02-13,Applebee's,24.34,peers
+2022-02-20,Applebee's,28.4,peers
+2022-02-27,Applebee's,37.52,peers
+2022-03-06,Applebee's,34.48,peers
+2022-03-13,Applebee's,38.54,peers
+2022-03-20,Applebee's,35.49,peers
+2022-03-27,Applebee's,36.51,peers
+2022-04-03,Applebee's,33.47,peers
+2022-04-10,Applebee's,37.52,peers
+2022-04-17,Applebee's,35.49,peers
+2022-04-24,Applebee's,32.45,peers
+2022-05-01,Applebee's,31.44,peers
+2022-05-08,Applebee's,34.48,peers
+2022-05-15,Applebee's,29.41,peers
+2022-05-22,Applebee's,33.47,peers
+2022-05-29,Applebee's,33.47,peers
+2022-06-05,Applebee's,30.42,peers
+2022-06-12,Applebee's,31.44,peers
+2022-06-19,Applebee's,35.49,peers
+2022-06-26,Applebee's,31.44,peers
+2022-07-03,Applebee's,35.49,peers
+2022-07-10,Applebee's,31.44,peers
+2022-07-17,Applebee's,35.49,peers
+2022-07-24,Applebee's,33.47,peers
+2022-07-31,Applebee's,32.45,peers
+2022-08-07,Applebee's,32.45,peers
+2022-08-14,Applebee's,29.41,peers
+2022-08-21,Applebee's,30.42,peers
+2022-08-28,Applebee's,31.44,peers
+2022-09-04,Applebee's,33.47,peers
+2022-09-11,Applebee's,35.49,peers
+2022-09-18,Applebee's,37.52,peers
+2022-09-25,Applebee's,32.45,peers
+2022-10-02,Applebee's,32.45,peers
+2022-10-09,Applebee's,33.47,peers
+2022-10-16,Applebee's,32.45,peers
+2022-10-23,Applebee's,31.44,peers
+2022-10-30,Applebee's,29.41,peers
+2022-11-06,Applebee's,37.52,peers
+2022-11-13,Applebee's,28.4,peers
+2022-11-20,Applebee's,28.4,peers
+2022-11-27,Applebee's,27.38,peers
+2022-12-04,Applebee's,28.4,peers
+2022-12-11,Applebee's,29.41,peers
+2022-12-18,Applebee's,31.44,peers
+2022-12-25,Applebee's,39.55,peers
+2023-01-01,Applebee's,32.45,peers
+2023-01-08,Applebee's,34.48,peers
+2023-01-15,Applebee's,39.55,peers
+2023-01-22,Applebee's,35.49,peers
+2023-01-29,Applebee's,37.52,peers
+2023-02-05,Applebee's,35.49,peers
+2023-02-12,Applebee's,37.52,peers
+2023-02-19,Applebee's,33.47,peers
+2023-02-26,Applebee's,33.47,peers
+2023-03-05,Applebee's,32.45,peers
+2023-03-12,Applebee's,31.44,peers
+2023-03-19,Applebee's,29.41,peers
+2023-03-26,Applebee's,28.4,peers
+2023-04-02,Applebee's,28.4,peers
+2023-04-09,Applebee's,29.41,peers
+2023-04-16,Applebee's,28.4,peers
+2023-04-23,Applebee's,26.37,peers
+2023-04-30,Applebee's,24.34,peers
+2023-05-07,Applebee's,24.34,peers
+2023-05-14,Applebee's,29.41,peers
+2023-05-21,Applebee's,28.4,peers
+2023-05-28,Applebee's,30.42,peers
+2023-06-04,Applebee's,32.45,peers
+2023-06-11,Applebee's,29.41,peers
+2023-06-18,Applebee's,29.41,peers
+2023-06-25,Applebee's,28.4,peers
+2023-07-02,Applebee's,32.45,peers
+2023-07-09,Applebee's,26.37,peers
+2023-07-16,Applebee's,29.41,peers
+2023-07-23,Applebee's,26.37,peers
+2023-07-30,Applebee's,25.35,peers
+2023-08-06,Applebee's,28.4,peers
+2023-08-13,Applebee's,36.51,peers
+2023-08-20,Applebee's,35.49,peers
+2023-08-27,Applebee's,32.45,peers
+2023-09-03,Applebee's,30.42,peers
+2023-09-10,Applebee's,27.38,peers
+2023-09-17,Applebee's,27.38,peers
+2023-09-24,Applebee's,25.35,peers
+2023-10-01,Applebee's,40.56,peers
+2023-10-08,Applebee's,44.62,peers
+2023-10-15,Applebee's,36.51,peers
+2023-10-22,Applebee's,32.45,peers
+2023-10-29,Applebee's,29.41,peers
+2023-11-05,Applebee's,33.47,peers
+2023-11-12,Applebee's,26.37,peers
+2023-11-19,Applebee's,27.38,peers
+2023-11-26,Applebee's,24.34,peers
+2023-12-03,Applebee's,25.35,peers
+2023-12-10,Applebee's,24.34,peers
+2023-12-17,Applebee's,27.38,peers
+2023-12-24,Applebee's,33.47,peers
+2023-12-31,Applebee's,28.0,peers
+2024-01-07,Applebee's,27.0,peers
+2024-01-14,Applebee's,36.0,peers
+2024-01-21,Applebee's,41.0,peers
+2024-01-28,Applebee's,29.0,peers
+2024-02-04,Applebee's,26.0,peers
+2024-02-11,Applebee's,27.0,peers
+2024-02-18,Applebee's,28.0,peers
+2024-02-25,Applebee's,26.0,peers
+2024-03-03,Applebee's,27.0,peers
+2024-03-10,Applebee's,25.0,peers
+2024-03-17,Applebee's,25.0,peers
+2024-03-24,Applebee's,27.0,peers
+2024-03-31,Applebee's,26.0,peers
+2024-04-07,Applebee's,24.0,peers
+2024-04-14,Applebee's,24.0,peers
+2024-04-21,Applebee's,24.0,peers
+2024-04-28,Applebee's,25.0,peers
+2024-05-05,Applebee's,29.0,peers
+2024-05-12,Applebee's,27.0,peers
+2024-05-19,Applebee's,24.0,peers
+2024-05-26,Applebee's,23.0,peers
+2024-06-02,Applebee's,23.0,peers
+2024-06-09,Applebee's,23.0,peers
+2024-06-16,Applebee's,25.0,peers
+2024-06-23,Applebee's,24.0,peers
+2024-06-30,Applebee's,25.0,peers
+2024-07-07,Applebee's,22.0,peers
+2024-07-14,Applebee's,22.0,peers
+2024-07-21,Applebee's,22.0,peers
+2024-07-28,Applebee's,27.0,peers
+2024-08-04,Applebee's,26.0,peers
+2024-08-11,Applebee's,25.0,peers
+2024-08-18,Applebee's,25.0,peers
+2024-08-25,Applebee's,22.0,peers
+2024-09-01,Applebee's,23.0,peers
+2024-09-08,Applebee's,21.0,peers
+2024-09-15,Applebee's,22.0,peers
+2024-09-22,Applebee's,21.0,peers
+2024-09-29,Applebee's,24.0,peers
+2024-10-06,Applebee's,27.0,peers
+2024-10-13,Applebee's,25.0,peers
+2024-10-20,Applebee's,20.0,peers
+2024-10-27,Applebee's,21.0,peers
+2024-11-03,Applebee's,18.0,peers
+2024-11-10,Applebee's,26.0,peers
+2024-11-17,Applebee's,18.0,peers
+2024-11-24,Applebee's,20.0,peers
+2024-12-01,Applebee's,18.0,peers
+2024-12-08,Applebee's,18.0,peers
+2024-12-15,Applebee's,19.0,peers
+2024-12-22,Applebee's,27.0,peers
+2024-12-29,Applebee's,26.0,peers
+2025-01-05,Applebee's,18.0,peers
+2025-01-12,Applebee's,19.0,peers
+2025-01-19,Applebee's,18.0,peers
+2025-01-26,Applebee's,18.0,peers
+2025-02-02,Applebee's,19.0,peers
+2025-02-09,Applebee's,20.0,peers
+2025-02-16,Applebee's,21.0,peers
+2025-02-23,Applebee's,22.0,peers
+2025-03-02,Applebee's,20.0,peers
+2025-03-09,Applebee's,21.0,peers
+2025-03-16,Applebee's,22.0,peers
+2025-03-23,Applebee's,18.0,peers
+2025-03-30,Applebee's,22.0,peers
+2025-04-06,Applebee's,22.0,peers
+2025-04-13,Applebee's,22.0,peers
+2025-04-20,Applebee's,22.0,peers
+2025-04-27,Applebee's,22.0,peers
+2025-05-04,Applebee's,19.0,peers
+2025-05-11,Applebee's,21.0,peers
+2025-05-18,Applebee's,23.0,peers
+2025-05-25,Applebee's,26.0,peers
+2025-06-01,Applebee's,22.0,peers
+2025-06-08,Applebee's,22.0,peers
+2025-06-15,Applebee's,22.0,peers
+2025-06-22,Applebee's,20.0,peers
+2025-06-29,Applebee's,21.0,peers
+2025-07-06,Applebee's,19.0,peers
+2025-07-13,Applebee's,21.0,peers
+2025-07-20,Applebee's,21.0,peers
+2025-07-27,Applebee's,22.0,peers
+2025-08-03,Applebee's,20.0,peers
+2025-08-10,Applebee's,20.0,peers
+2025-08-17,Applebee's,20.0,peers
+2025-08-24,Applebee's,18.0,peers
+2025-08-31,Applebee's,18.0,peers
+2025-09-07,Applebee's,16.0,peers
+2025-09-14,Applebee's,17.0,peers
+2025-09-21,Applebee's,17.0,peers
+2025-09-28,Applebee's,17.0,peers
+2025-10-05,Applebee's,18.0,peers
+2025-10-12,Applebee's,19.0,peers
+2025-10-19,Applebee's,18.0,peers
+2025-10-26,Applebee's,18.0,peers
+2025-11-02,Applebee's,18.0,peers
+2025-11-09,Applebee's,25.0,peers
+2025-11-16,Applebee's,17.0,peers
+2025-11-23,Applebee's,17.0,peers
+2025-11-30,Applebee's,16.0,peers
+2025-12-07,Applebee's,16.0,peers
+2025-12-14,Applebee's,17.0,peers
+2025-12-21,Applebee's,25.0,peers
+2025-12-28,Applebee's,24.0,peers
+2026-01-04,Applebee's,21.0,peers
+2026-01-11,Applebee's,22.0,peers
+2026-01-18,Applebee's,19.0,peers
+2026-01-25,Applebee's,19.0,peers
+2026-02-01,Applebee's,19.0,peers
+2026-02-08,Applebee's,19.0,peers
+2026-02-15,Applebee's,19.0,peers
+2026-02-22,Applebee's,15.0,peers
+2026-03-01,Applebee's,15.0,peers
+2026-03-08,Applebee's,14.0,peers
+2026-03-15,Applebee's,14.0,peers
+2026-03-22,Applebee's,13.0,peers
+2026-03-29,Applebee's,13.0,peers
+2026-04-05,Applebee's,15.0,peers
+2026-04-12,Applebee's,11.0,peers
+2019-12-29,Olive Garden,107.89,peers
+2020-01-05,Olive Garden,80.53,peers
+2020-01-12,Olive Garden,79.01,peers
+2020-01-19,Olive Garden,82.05,peers
+2020-01-26,Olive Garden,75.98,peers
+2020-02-02,Olive Garden,77.5,peers
+2020-02-09,Olive Garden,107.89,peers
+2020-02-16,Olive Garden,85.09,peers
+2020-02-23,Olive Garden,79.01,peers
+2020-03-01,Olive Garden,75.98,peers
+2020-03-08,Olive Garden,68.38,peers
+2020-03-15,Olive Garden,62.3,peers
+2020-03-22,Olive Garden,91.17,peers
+2020-03-29,Olive Garden,92.69,peers
+2020-04-05,Olive Garden,101.81,peers
+2020-04-12,Olive Garden,112.44,peers
+2020-04-19,Olive Garden,104.85,peers
+2020-04-26,Olive Garden,103.33,peers
+2020-05-03,Olive Garden,113.96,peers
+2020-05-10,Olive Garden,151.95,peers
+2020-05-17,Olive Garden,101.81,peers
+2020-05-24,Olive Garden,92.69,peers
+2020-05-31,Olive Garden,89.65,peers
+2020-06-07,Olive Garden,85.09,peers
+2020-06-14,Olive Garden,88.13,peers
+2020-06-21,Olive Garden,88.13,peers
+2020-06-28,Olive Garden,82.05,peers
+2020-07-05,Olive Garden,83.57,peers
+2020-07-12,Olive Garden,83.57,peers
+2020-07-19,Olive Garden,83.57,peers
+2020-07-26,Olive Garden,91.17,peers
+2020-08-02,Olive Garden,86.61,peers
+2020-08-09,Olive Garden,80.53,peers
+2020-08-16,Olive Garden,80.53,peers
+2020-08-23,Olive Garden,79.01,peers
+2020-08-30,Olive Garden,72.94,peers
+2020-09-06,Olive Garden,82.05,peers
+2020-09-13,Olive Garden,77.5,peers
+2020-09-20,Olive Garden,74.46,peers
+2020-09-27,Olive Garden,75.98,peers
+2020-10-04,Olive Garden,77.5,peers
+2020-10-11,Olive Garden,79.01,peers
+2020-10-18,Olive Garden,80.53,peers
+2020-10-25,Olive Garden,77.5,peers
+2020-11-01,Olive Garden,66.86,peers
+2020-11-08,Olive Garden,92.69,peers
+2020-11-15,Olive Garden,79.01,peers
+2020-11-22,Olive Garden,66.86,peers
+2020-11-29,Olive Garden,72.94,peers
+2020-12-06,Olive Garden,82.05,peers
+2020-12-13,Olive Garden,88.13,peers
+2020-12-20,Olive Garden,95.73,peers
+2020-12-27,Olive Garden,110.92,peers
+2021-01-03,Olive Garden,95.73,peers
+2021-01-10,Olive Garden,92.69,peers
+2021-01-17,Olive Garden,89.65,peers
+2021-01-24,Olive Garden,85.09,peers
+2021-01-31,Olive Garden,82.05,peers
+2021-02-07,Olive Garden,88.13,peers
+2021-02-14,Olive Garden,113.96,peers
+2021-02-21,Olive Garden,85.09,peers
+2021-02-28,Olive Garden,85.09,peers
+2021-03-07,Olive Garden,88.13,peers
+2021-03-14,Olive Garden,97.25,peers
+2021-03-21,Olive Garden,95.73,peers
+2021-03-28,Olive Garden,95.73,peers
+2021-04-04,Olive Garden,85.09,peers
+2021-04-11,Olive Garden,89.65,peers
+2021-04-18,Olive Garden,92.69,peers
+2021-04-25,Olive Garden,82.05,peers
+2021-05-02,Olive Garden,94.21,peers
+2021-05-09,Olive Garden,118.52,peers
+2021-05-16,Olive Garden,79.01,peers
+2021-05-23,Olive Garden,85.09,peers
+2021-05-30,Olive Garden,83.57,peers
+2021-06-06,Olive Garden,79.01,peers
+2021-06-13,Olive Garden,83.57,peers
+2021-06-20,Olive Garden,86.61,peers
+2021-06-27,Olive Garden,74.46,peers
+2021-07-04,Olive Garden,82.05,peers
+2021-07-11,Olive Garden,85.09,peers
+2021-07-18,Olive Garden,77.5,peers
+2021-07-25,Olive Garden,80.53,peers
+2021-08-01,Olive Garden,82.05,peers
+2021-08-08,Olive Garden,74.46,peers
+2021-08-15,Olive Garden,77.5,peers
+2021-08-22,Olive Garden,85.09,peers
+2021-08-29,Olive Garden,71.42,peers
+2021-09-05,Olive Garden,77.5,peers
+2021-09-12,Olive Garden,72.94,peers
+2021-09-19,Olive Garden,74.46,peers
+2021-09-26,Olive Garden,74.46,peers
+2021-10-03,Olive Garden,75.98,peers
+2021-10-10,Olive Garden,80.53,peers
+2021-10-17,Olive Garden,80.53,peers
+2021-10-24,Olive Garden,72.94,peers
+2021-10-31,Olive Garden,74.46,peers
+2021-11-07,Olive Garden,91.17,peers
+2021-11-14,Olive Garden,77.5,peers
+2021-11-21,Olive Garden,68.38,peers
+2021-11-28,Olive Garden,65.34,peers
+2021-12-05,Olive Garden,77.5,peers
+2021-12-12,Olive Garden,86.61,peers
+2021-12-19,Olive Garden,104.85,peers
+2021-12-26,Olive Garden,101.03,peers
+2022-01-02,Olive Garden,79.6,peers
+2022-01-09,Olive Garden,72.46,peers
+2022-01-16,Olive Garden,71.44,peers
+2022-01-23,Olive Garden,71.44,peers
+2022-01-30,Olive Garden,69.39,peers
+2022-02-06,Olive Garden,74.5,peers
+2022-02-13,Olive Garden,88.78,peers
+2022-02-20,Olive Garden,73.48,peers
+2022-02-27,Olive Garden,69.39,peers
+2022-03-06,Olive Garden,68.37,peers
+2022-03-13,Olive Garden,66.33,peers
+2022-03-20,Olive Garden,66.33,peers
+2022-03-27,Olive Garden,62.25,peers
+2022-04-03,Olive Garden,62.25,peers
+2022-04-10,Olive Garden,68.37,peers
+2022-04-17,Olive Garden,63.27,peers
+2022-04-24,Olive Garden,62.25,peers
+2022-05-01,Olive Garden,66.33,peers
+2022-05-08,Olive Garden,77.56,peers
+2022-05-15,Olive Garden,62.25,peers
+2022-05-22,Olive Garden,63.27,peers
+2022-05-29,Olive Garden,60.21,peers
+2022-06-05,Olive Garden,59.19,peers
+2022-06-12,Olive Garden,57.15,peers
+2022-06-19,Olive Garden,67.35,peers
+2022-06-26,Olive Garden,60.21,peers
+2022-07-03,Olive Garden,61.23,peers
+2022-07-10,Olive Garden,65.31,peers
+2022-07-17,Olive Garden,63.27,peers
+2022-07-24,Olive Garden,64.29,peers
+2022-07-31,Olive Garden,65.31,peers
+2022-08-07,Olive Garden,65.31,peers
+2022-08-14,Olive Garden,67.35,peers
+2022-08-21,Olive Garden,63.27,peers
+2022-08-28,Olive Garden,60.21,peers
+2022-09-04,Olive Garden,63.27,peers
+2022-09-11,Olive Garden,60.21,peers
+2022-09-18,Olive Garden,59.19,peers
+2022-09-25,Olive Garden,61.23,peers
+2022-10-02,Olive Garden,67.35,peers
+2022-10-09,Olive Garden,72.46,peers
+2022-10-16,Olive Garden,69.39,peers
+2022-10-23,Olive Garden,67.35,peers
+2022-10-30,Olive Garden,67.35,peers
+2022-11-06,Olive Garden,80.62,peers
+2022-11-13,Olive Garden,68.37,peers
+2022-11-20,Olive Garden,59.19,peers
+2022-11-27,Olive Garden,58.17,peers
+2022-12-04,Olive Garden,72.46,peers
+2022-12-11,Olive Garden,74.5,peers
+2022-12-18,Olive Garden,86.74,peers
+2022-12-25,Olive Garden,89.8,peers
+2023-01-01,Olive Garden,78.58,peers
+2023-01-08,Olive Garden,69.39,peers
+2023-01-15,Olive Garden,69.39,peers
+2023-01-22,Olive Garden,68.37,peers
+2023-01-29,Olive Garden,66.33,peers
+2023-02-05,Olive Garden,66.33,peers
+2023-02-12,Olive Garden,83.68,peers
+2023-02-19,Olive Garden,71.44,peers
+2023-02-26,Olive Garden,65.31,peers
+2023-03-05,Olive Garden,67.35,peers
+2023-03-12,Olive Garden,67.35,peers
+2023-03-19,Olive Garden,63.27,peers
+2023-03-26,Olive Garden,64.29,peers
+2023-04-02,Olive Garden,64.29,peers
+2023-04-09,Olive Garden,60.21,peers
+2023-04-16,Olive Garden,61.23,peers
+2023-04-23,Olive Garden,60.21,peers
+2023-04-30,Olive Garden,57.15,peers
+2023-05-07,Olive Garden,67.35,peers
+2023-05-14,Olive Garden,75.52,peers
+2023-05-21,Olive Garden,60.21,peers
+2023-05-28,Olive Garden,60.21,peers
+2023-06-04,Olive Garden,62.25,peers
+2023-06-11,Olive Garden,61.23,peers
+2023-06-18,Olive Garden,64.29,peers
+2023-06-25,Olive Garden,59.19,peers
+2023-07-02,Olive Garden,67.35,peers
+2023-07-09,Olive Garden,61.23,peers
+2023-07-16,Olive Garden,61.23,peers
+2023-07-23,Olive Garden,62.25,peers
+2023-07-30,Olive Garden,61.23,peers
+2023-08-06,Olive Garden,63.27,peers
+2023-08-13,Olive Garden,62.25,peers
+2023-08-20,Olive Garden,60.21,peers
+2023-08-27,Olive Garden,56.13,peers
+2023-09-03,Olive Garden,57.15,peers
+2023-09-10,Olive Garden,57.15,peers
+2023-09-17,Olive Garden,62.25,peers
+2023-09-24,Olive Garden,70.42,peers
+2023-10-01,Olive Garden,76.54,peers
+2023-10-08,Olive Garden,78.58,peers
+2023-10-15,Olive Garden,77.56,peers
+2023-10-22,Olive Garden,71.44,peers
+2023-10-29,Olive Garden,70.42,peers
+2023-11-05,Olive Garden,80.62,peers
+2023-11-12,Olive Garden,75.52,peers
+2023-11-19,Olive Garden,63.27,peers
+2023-11-26,Olive Garden,66.33,peers
+2023-12-03,Olive Garden,67.35,peers
+2023-12-10,Olive Garden,70.42,peers
+2023-12-17,Olive Garden,78.58,peers
+2023-12-24,Olive Garden,81.64,peers
+2023-12-31,Olive Garden,78.0,peers
+2024-01-07,Olive Garden,63.0,peers
+2024-01-14,Olive Garden,64.0,peers
+2024-01-21,Olive Garden,58.0,peers
+2024-01-28,Olive Garden,61.0,peers
+2024-02-04,Olive Garden,63.0,peers
+2024-02-11,Olive Garden,76.0,peers
+2024-02-18,Olive Garden,67.0,peers
+2024-02-25,Olive Garden,61.0,peers
+2024-03-03,Olive Garden,61.0,peers
+2024-03-10,Olive Garden,61.0,peers
+2024-03-17,Olive Garden,57.0,peers
+2024-03-24,Olive Garden,61.0,peers
+2024-03-31,Olive Garden,57.0,peers
+2024-04-07,Olive Garden,55.0,peers
+2024-04-14,Olive Garden,55.0,peers
+2024-04-21,Olive Garden,56.0,peers
+2024-04-28,Olive Garden,56.0,peers
+2024-05-05,Olive Garden,60.0,peers
+2024-05-12,Olive Garden,70.0,peers
+2024-05-19,Olive Garden,55.0,peers
+2024-05-26,Olive Garden,56.0,peers
+2024-06-02,Olive Garden,58.0,peers
+2024-06-09,Olive Garden,56.0,peers
+2024-06-16,Olive Garden,61.0,peers
+2024-06-23,Olive Garden,57.0,peers
+2024-06-30,Olive Garden,59.0,peers
+2024-07-07,Olive Garden,55.0,peers
+2024-07-14,Olive Garden,57.0,peers
+2024-07-21,Olive Garden,57.0,peers
+2024-07-28,Olive Garden,56.0,peers
+2024-08-04,Olive Garden,55.0,peers
+2024-08-11,Olive Garden,58.0,peers
+2024-08-18,Olive Garden,59.0,peers
+2024-08-25,Olive Garden,64.0,peers
+2024-09-01,Olive Garden,64.0,peers
+2024-09-08,Olive Garden,61.0,peers
+2024-09-15,Olive Garden,61.0,peers
+2024-09-22,Olive Garden,60.0,peers
+2024-09-29,Olive Garden,64.0,peers
+2024-10-06,Olive Garden,64.0,peers
+2024-10-13,Olive Garden,61.0,peers
+2024-10-20,Olive Garden,58.0,peers
+2024-10-27,Olive Garden,57.0,peers
+2024-11-03,Olive Garden,57.0,peers
+2024-11-10,Olive Garden,68.0,peers
+2024-11-17,Olive Garden,57.0,peers
+2024-11-24,Olive Garden,51.0,peers
+2024-12-01,Olive Garden,55.0,peers
+2024-12-08,Olive Garden,56.0,peers
+2024-12-15,Olive Garden,65.0,peers
+2024-12-22,Olive Garden,75.0,peers
+2024-12-29,Olive Garden,76.0,peers
+2025-01-05,Olive Garden,55.0,peers
+2025-01-12,Olive Garden,59.0,peers
+2025-01-19,Olive Garden,58.0,peers
+2025-01-26,Olive Garden,55.0,peers
+2025-02-02,Olive Garden,58.0,peers
+2025-02-09,Olive Garden,71.0,peers
+2025-02-16,Olive Garden,62.0,peers
+2025-02-23,Olive Garden,55.0,peers
+2025-03-02,Olive Garden,56.0,peers
+2025-03-09,Olive Garden,56.0,peers
+2025-03-16,Olive Garden,59.0,peers
+2025-03-23,Olive Garden,57.0,peers
+2025-03-30,Olive Garden,57.0,peers
+2025-04-06,Olive Garden,58.0,peers
+2025-04-13,Olive Garden,57.0,peers
+2025-04-20,Olive Garden,57.0,peers
+2025-04-27,Olive Garden,54.0,peers
+2025-05-04,Olive Garden,56.0,peers
+2025-05-11,Olive Garden,66.0,peers
+2025-05-18,Olive Garden,54.0,peers
+2025-05-25,Olive Garden,56.0,peers
+2025-06-01,Olive Garden,52.0,peers
+2025-06-08,Olive Garden,54.0,peers
+2025-06-15,Olive Garden,55.0,peers
+2025-06-22,Olive Garden,50.0,peers
+2025-06-29,Olive Garden,53.0,peers
+2025-07-06,Olive Garden,53.0,peers
+2025-07-13,Olive Garden,55.0,peers
+2025-07-20,Olive Garden,57.0,peers
+2025-07-27,Olive Garden,56.0,peers
+2025-08-03,Olive Garden,57.0,peers
+2025-08-10,Olive Garden,58.0,peers
+2025-08-17,Olive Garden,59.0,peers
+2025-08-24,Olive Garden,60.0,peers
+2025-08-31,Olive Garden,65.0,peers
+2025-09-07,Olive Garden,60.0,peers
+2025-09-14,Olive Garden,62.0,peers
+2025-09-21,Olive Garden,62.0,peers
+2025-09-28,Olive Garden,57.0,peers
+2025-10-05,Olive Garden,61.0,peers
+2025-10-12,Olive Garden,64.0,peers
+2025-10-19,Olive Garden,59.0,peers
+2025-10-26,Olive Garden,59.0,peers
+2025-11-02,Olive Garden,58.0,peers
+2025-11-09,Olive Garden,72.0,peers
+2025-11-16,Olive Garden,60.0,peers
+2025-11-23,Olive Garden,51.0,peers
+2025-11-30,Olive Garden,55.0,peers
+2025-12-07,Olive Garden,56.0,peers
+2025-12-14,Olive Garden,62.0,peers
+2025-12-21,Olive Garden,75.0,peers
+2025-12-28,Olive Garden,81.0,peers
+2026-01-04,Olive Garden,64.0,peers
+2026-01-11,Olive Garden,60.0,peers
+2026-01-18,Olive Garden,60.0,peers
+2026-01-25,Olive Garden,58.0,peers
+2026-02-01,Olive Garden,69.0,peers
+2026-02-08,Olive Garden,83.0,peers
+2026-02-15,Olive Garden,67.0,peers
+2026-02-22,Olive Garden,61.0,peers
+2026-03-01,Olive Garden,60.0,peers
+2026-03-08,Olive Garden,65.0,peers
+2026-03-15,Olive Garden,63.0,peers
+2026-03-22,Olive Garden,61.0,peers
+2026-03-29,Olive Garden,60.0,peers
+2026-04-05,Olive Garden,62.0,peers
+2026-04-12,Olive Garden,56.0,peers
+2019-12-29,Texas Roadhouse,71.57,peers
+2020-01-05,Texas Roadhouse,45.68,peers
+2020-01-12,Texas Roadhouse,45.68,peers
+2020-01-19,Texas Roadhouse,48.73,peers
+2020-01-26,Texas Roadhouse,44.16,peers
+2020-02-02,Texas Roadhouse,42.64,peers
+2020-02-09,Texas Roadhouse,70.05,peers
+2020-02-16,Texas Roadhouse,51.77,peers
+2020-02-23,Texas Roadhouse,48.73,peers
+2020-03-01,Texas Roadhouse,47.2,peers
+2020-03-08,Texas Roadhouse,38.07,peers
+2020-03-15,Texas Roadhouse,42.64,peers
+2020-03-22,Texas Roadhouse,63.95,peers
+2020-03-29,Texas Roadhouse,82.23,peers
+2020-04-05,Texas Roadhouse,80.71,peers
+2020-04-12,Texas Roadhouse,80.71,peers
+2020-04-19,Texas Roadhouse,71.57,peers
+2020-04-26,Texas Roadhouse,65.48,peers
+2020-05-03,Texas Roadhouse,70.05,peers
+2020-05-10,Texas Roadhouse,92.89,peers
+2020-05-17,Texas Roadhouse,63.95,peers
+2020-05-24,Texas Roadhouse,65.48,peers
+2020-05-31,Texas Roadhouse,60.91,peers
+2020-06-07,Texas Roadhouse,65.48,peers
+2020-06-14,Texas Roadhouse,68.52,peers
+2020-06-21,Texas Roadhouse,76.14,peers
+2020-06-28,Texas Roadhouse,60.91,peers
+2020-07-05,Texas Roadhouse,56.34,peers
+2020-07-12,Texas Roadhouse,54.82,peers
+2020-07-19,Texas Roadhouse,53.3,peers
+2020-07-26,Texas Roadhouse,54.82,peers
+2020-08-02,Texas Roadhouse,57.86,peers
+2020-08-09,Texas Roadhouse,57.86,peers
+2020-08-16,Texas Roadhouse,54.82,peers
+2020-08-23,Texas Roadhouse,50.25,peers
+2020-08-30,Texas Roadhouse,53.3,peers
+2020-09-06,Texas Roadhouse,54.82,peers
+2020-09-13,Texas Roadhouse,53.3,peers
+2020-09-20,Texas Roadhouse,51.77,peers
+2020-09-27,Texas Roadhouse,53.3,peers
+2020-10-04,Texas Roadhouse,51.77,peers
+2020-10-11,Texas Roadhouse,59.39,peers
+2020-10-18,Texas Roadhouse,59.39,peers
+2020-10-25,Texas Roadhouse,53.3,peers
+2020-11-01,Texas Roadhouse,47.2,peers
+2020-11-08,Texas Roadhouse,67.0,peers
+2020-11-15,Texas Roadhouse,53.3,peers
+2020-11-22,Texas Roadhouse,53.3,peers
+2020-11-29,Texas Roadhouse,48.73,peers
+2020-12-06,Texas Roadhouse,53.3,peers
+2020-12-13,Texas Roadhouse,56.34,peers
+2020-12-20,Texas Roadhouse,65.48,peers
+2020-12-27,Texas Roadhouse,85.27,peers
+2021-01-03,Texas Roadhouse,70.05,peers
+2021-01-10,Texas Roadhouse,67.0,peers
+2021-01-17,Texas Roadhouse,67.0,peers
+2021-01-24,Texas Roadhouse,67.0,peers
+2021-01-31,Texas Roadhouse,65.48,peers
+2021-02-07,Texas Roadhouse,70.05,peers
+2021-02-14,Texas Roadhouse,100.5,peers
+2021-02-21,Texas Roadhouse,73.09,peers
+2021-02-28,Texas Roadhouse,76.14,peers
+2021-03-07,Texas Roadhouse,71.57,peers
+2021-03-14,Texas Roadhouse,88.32,peers
+2021-03-21,Texas Roadhouse,103.55,peers
+2021-03-28,Texas Roadhouse,79.18,peers
+2021-04-04,Texas Roadhouse,76.14,peers
+2021-04-11,Texas Roadhouse,74.61,peers
+2021-04-18,Texas Roadhouse,73.09,peers
+2021-04-25,Texas Roadhouse,70.05,peers
+2021-05-02,Texas Roadhouse,76.14,peers
+2021-05-09,Texas Roadhouse,86.8,peers
+2021-05-16,Texas Roadhouse,63.95,peers
+2021-05-23,Texas Roadhouse,68.52,peers
+2021-05-30,Texas Roadhouse,71.57,peers
+2021-06-06,Texas Roadhouse,65.48,peers
+2021-06-13,Texas Roadhouse,73.09,peers
+2021-06-20,Texas Roadhouse,83.75,peers
+2021-06-27,Texas Roadhouse,63.95,peers
+2021-07-04,Texas Roadhouse,70.05,peers
+2021-07-11,Texas Roadhouse,67.0,peers
+2021-07-18,Texas Roadhouse,70.05,peers
+2021-07-25,Texas Roadhouse,68.52,peers
+2021-08-01,Texas Roadhouse,63.95,peers
+2021-08-08,Texas Roadhouse,63.95,peers
+2021-08-15,Texas Roadhouse,63.95,peers
+2021-08-22,Texas Roadhouse,60.91,peers
+2021-08-29,Texas Roadhouse,57.86,peers
+2021-09-05,Texas Roadhouse,65.48,peers
+2021-09-12,Texas Roadhouse,60.91,peers
+2021-09-19,Texas Roadhouse,62.43,peers
+2021-09-26,Texas Roadhouse,60.91,peers
+2021-10-03,Texas Roadhouse,60.91,peers
+2021-10-10,Texas Roadhouse,68.52,peers
+2021-10-17,Texas Roadhouse,63.95,peers
+2021-10-24,Texas Roadhouse,60.91,peers
+2021-10-31,Texas Roadhouse,63.95,peers
+2021-11-07,Texas Roadhouse,80.71,peers
+2021-11-14,Texas Roadhouse,67.0,peers
+2021-11-21,Texas Roadhouse,67.0,peers
+2021-11-28,Texas Roadhouse,59.39,peers
+2021-12-05,Texas Roadhouse,62.43,peers
+2021-12-12,Texas Roadhouse,73.09,peers
+2021-12-19,Texas Roadhouse,85.27,peers
+2021-12-26,Texas Roadhouse,102.09,peers
+2022-01-02,Texas Roadhouse,68.4,peers
+2022-01-09,Texas Roadhouse,64.32,peers
+2022-01-16,Texas Roadhouse,62.28,peers
+2022-01-23,Texas Roadhouse,64.32,peers
+2022-01-30,Texas Roadhouse,64.32,peers
+2022-02-06,Texas Roadhouse,75.55,peers
+2022-02-13,Texas Roadhouse,86.78,peers
+2022-02-20,Texas Roadhouse,78.61,peers
+2022-02-27,Texas Roadhouse,70.44,peers
+2022-03-06,Texas Roadhouse,67.38,peers
+2022-03-13,Texas Roadhouse,69.42,peers
+2022-03-20,Texas Roadhouse,64.32,peers
+2022-03-27,Texas Roadhouse,61.26,peers
+2022-04-03,Texas Roadhouse,60.23,peers
+2022-04-10,Texas Roadhouse,59.21,peers
+2022-04-17,Texas Roadhouse,57.17,peers
+2022-04-24,Texas Roadhouse,58.19,peers
+2022-05-01,Texas Roadhouse,61.26,peers
+2022-05-08,Texas Roadhouse,71.47,peers
+2022-05-15,Texas Roadhouse,57.17,peers
+2022-05-22,Texas Roadhouse,63.3,peers
+2022-05-29,Texas Roadhouse,62.28,peers
+2022-06-05,Texas Roadhouse,58.19,peers
+2022-06-12,Texas Roadhouse,61.26,peers
+2022-06-19,Texas Roadhouse,70.44,peers
+2022-06-26,Texas Roadhouse,57.17,peers
+2022-07-03,Texas Roadhouse,57.17,peers
+2022-07-10,Texas Roadhouse,55.13,peers
+2022-07-17,Texas Roadhouse,58.19,peers
+2022-07-24,Texas Roadhouse,59.21,peers
+2022-07-31,Texas Roadhouse,60.23,peers
+2022-08-07,Texas Roadhouse,61.26,peers
+2022-08-14,Texas Roadhouse,58.19,peers
+2022-08-21,Texas Roadhouse,56.15,peers
+2022-08-28,Texas Roadhouse,54.11,peers
+2022-09-04,Texas Roadhouse,58.19,peers
+2022-09-11,Texas Roadhouse,52.07,peers
+2022-09-18,Texas Roadhouse,53.09,peers
+2022-09-25,Texas Roadhouse,53.09,peers
+2022-10-02,Texas Roadhouse,58.19,peers
+2022-10-09,Texas Roadhouse,57.17,peers
+2022-10-16,Texas Roadhouse,53.09,peers
+2022-10-23,Texas Roadhouse,53.09,peers
+2022-10-30,Texas Roadhouse,54.11,peers
+2022-11-06,Texas Roadhouse,67.38,peers
+2022-11-13,Texas Roadhouse,59.21,peers
+2022-11-20,Texas Roadhouse,59.21,peers
+2022-11-27,Texas Roadhouse,50.03,peers
+2022-12-04,Texas Roadhouse,55.13,peers
+2022-12-11,Texas Roadhouse,66.36,peers
+2022-12-18,Texas Roadhouse,74.53,peers
+2022-12-25,Texas Roadhouse,98.01,peers
+2023-01-01,Texas Roadhouse,75.55,peers
+2023-01-08,Texas Roadhouse,70.44,peers
+2023-01-15,Texas Roadhouse,72.49,peers
+2023-01-22,Texas Roadhouse,66.36,peers
+2023-01-29,Texas Roadhouse,64.32,peers
+2023-02-05,Texas Roadhouse,65.34,peers
+2023-02-12,Texas Roadhouse,87.8,peers
+2023-02-19,Texas Roadhouse,70.44,peers
+2023-02-26,Texas Roadhouse,69.42,peers
+2023-03-05,Texas Roadhouse,66.36,peers
+2023-03-12,Texas Roadhouse,65.34,peers
+2023-03-19,Texas Roadhouse,69.42,peers
+2023-03-26,Texas Roadhouse,74.53,peers
+2023-04-02,Texas Roadhouse,67.38,peers
+2023-04-09,Texas Roadhouse,61.26,peers
+2023-04-16,Texas Roadhouse,59.21,peers
+2023-04-23,Texas Roadhouse,61.26,peers
+2023-04-30,Texas Roadhouse,58.19,peers
+2023-05-07,Texas Roadhouse,67.38,peers
+2023-05-14,Texas Roadhouse,78.61,peers
+2023-05-21,Texas Roadhouse,59.21,peers
+2023-05-28,Texas Roadhouse,60.23,peers
+2023-06-04,Texas Roadhouse,60.23,peers
+2023-06-11,Texas Roadhouse,65.34,peers
+2023-06-18,Texas Roadhouse,73.51,peers
+2023-06-25,Texas Roadhouse,62.28,peers
+2023-07-02,Texas Roadhouse,67.38,peers
+2023-07-09,Texas Roadhouse,59.21,peers
+2023-07-16,Texas Roadhouse,61.26,peers
+2023-07-23,Texas Roadhouse,60.23,peers
+2023-07-30,Texas Roadhouse,62.28,peers
+2023-08-06,Texas Roadhouse,60.23,peers
+2023-08-13,Texas Roadhouse,62.28,peers
+2023-08-20,Texas Roadhouse,57.17,peers
+2023-08-27,Texas Roadhouse,54.11,peers
+2023-09-03,Texas Roadhouse,58.19,peers
+2023-09-10,Texas Roadhouse,52.07,peers
+2023-09-17,Texas Roadhouse,53.09,peers
+2023-09-24,Texas Roadhouse,57.17,peers
+2023-10-01,Texas Roadhouse,56.15,peers
+2023-10-08,Texas Roadhouse,56.15,peers
+2023-10-15,Texas Roadhouse,58.19,peers
+2023-10-22,Texas Roadhouse,56.15,peers
+2023-10-29,Texas Roadhouse,57.17,peers
+2023-11-05,Texas Roadhouse,77.59,peers
+2023-11-12,Texas Roadhouse,72.49,peers
+2023-11-19,Texas Roadhouse,76.57,peers
+2023-11-26,Texas Roadhouse,57.17,peers
+2023-12-03,Texas Roadhouse,62.28,peers
+2023-12-10,Texas Roadhouse,67.38,peers
+2023-12-17,Texas Roadhouse,78.61,peers
+2023-12-24,Texas Roadhouse,98.01,peers
+2023-12-31,Texas Roadhouse,92.0,peers
+2024-01-07,Texas Roadhouse,69.0,peers
+2024-01-14,Texas Roadhouse,71.0,peers
+2024-01-21,Texas Roadhouse,74.0,peers
+2024-01-28,Texas Roadhouse,80.0,peers
+2024-02-04,Texas Roadhouse,73.0,peers
+2024-02-11,Texas Roadhouse,96.0,peers
+2024-02-18,Texas Roadhouse,82.0,peers
+2024-02-25,Texas Roadhouse,75.0,peers
+2024-03-03,Texas Roadhouse,75.0,peers
+2024-03-10,Texas Roadhouse,81.0,peers
+2024-03-17,Texas Roadhouse,73.0,peers
+2024-03-24,Texas Roadhouse,75.0,peers
+2024-03-31,Texas Roadhouse,68.0,peers
+2024-04-07,Texas Roadhouse,66.0,peers
+2024-04-14,Texas Roadhouse,66.0,peers
+2024-04-21,Texas Roadhouse,67.0,peers
+2024-04-28,Texas Roadhouse,67.0,peers
+2024-05-05,Texas Roadhouse,71.0,peers
+2024-05-12,Texas Roadhouse,79.0,peers
+2024-05-19,Texas Roadhouse,65.0,peers
+2024-05-26,Texas Roadhouse,70.0,peers
+2024-06-02,Texas Roadhouse,65.0,peers
+2024-06-09,Texas Roadhouse,69.0,peers
+2024-06-16,Texas Roadhouse,78.0,peers
+2024-06-23,Texas Roadhouse,82.0,peers
+2024-06-30,Texas Roadhouse,71.0,peers
+2024-07-07,Texas Roadhouse,67.0,peers
+2024-07-14,Texas Roadhouse,64.0,peers
+2024-07-21,Texas Roadhouse,67.0,peers
+2024-07-28,Texas Roadhouse,63.0,peers
+2024-08-04,Texas Roadhouse,62.0,peers
+2024-08-11,Texas Roadhouse,63.0,peers
+2024-08-18,Texas Roadhouse,62.0,peers
+2024-08-25,Texas Roadhouse,57.0,peers
+2024-09-01,Texas Roadhouse,64.0,peers
+2024-09-08,Texas Roadhouse,65.0,peers
+2024-09-15,Texas Roadhouse,60.0,peers
+2024-09-22,Texas Roadhouse,60.0,peers
+2024-09-29,Texas Roadhouse,58.0,peers
+2024-10-06,Texas Roadhouse,61.0,peers
+2024-10-13,Texas Roadhouse,57.0,peers
+2024-10-20,Texas Roadhouse,56.0,peers
+2024-10-27,Texas Roadhouse,56.0,peers
+2024-11-03,Texas Roadhouse,55.0,peers
+2024-11-10,Texas Roadhouse,75.0,peers
+2024-11-17,Texas Roadhouse,60.0,peers
+2024-11-24,Texas Roadhouse,64.0,peers
+2024-12-01,Texas Roadhouse,52.0,peers
+2024-12-08,Texas Roadhouse,56.0,peers
+2024-12-15,Texas Roadhouse,61.0,peers
+2024-12-22,Texas Roadhouse,86.0,peers
+2024-12-29,Texas Roadhouse,95.0,peers
+2025-01-05,Texas Roadhouse,59.0,peers
+2025-01-12,Texas Roadhouse,61.0,peers
+2025-01-19,Texas Roadhouse,63.0,peers
+2025-01-26,Texas Roadhouse,63.0,peers
+2025-02-02,Texas Roadhouse,60.0,peers
+2025-02-09,Texas Roadhouse,81.0,peers
+2025-02-16,Texas Roadhouse,69.0,peers
+2025-02-23,Texas Roadhouse,63.0,peers
+2025-03-02,Texas Roadhouse,62.0,peers
+2025-03-09,Texas Roadhouse,64.0,peers
+2025-03-16,Texas Roadhouse,61.0,peers
+2025-03-23,Texas Roadhouse,59.0,peers
+2025-03-30,Texas Roadhouse,61.0,peers
+2025-04-06,Texas Roadhouse,60.0,peers
+2025-04-13,Texas Roadhouse,62.0,peers
+2025-04-20,Texas Roadhouse,60.0,peers
+2025-04-27,Texas Roadhouse,57.0,peers
+2025-05-04,Texas Roadhouse,64.0,peers
+2025-05-11,Texas Roadhouse,70.0,peers
+2025-05-18,Texas Roadhouse,59.0,peers
+2025-05-25,Texas Roadhouse,61.0,peers
+2025-06-01,Texas Roadhouse,56.0,peers
+2025-06-08,Texas Roadhouse,59.0,peers
+2025-06-15,Texas Roadhouse,70.0,peers
+2025-06-22,Texas Roadhouse,57.0,peers
+2025-06-29,Texas Roadhouse,56.0,peers
+2025-07-06,Texas Roadhouse,56.0,peers
+2025-07-13,Texas Roadhouse,56.0,peers
+2025-07-20,Texas Roadhouse,59.0,peers
+2025-07-27,Texas Roadhouse,58.0,peers
+2025-08-03,Texas Roadhouse,59.0,peers
+2025-08-10,Texas Roadhouse,60.0,peers
+2025-08-17,Texas Roadhouse,57.0,peers
+2025-08-24,Texas Roadhouse,57.0,peers
+2025-08-31,Texas Roadhouse,61.0,peers
+2025-09-07,Texas Roadhouse,49.0,peers
+2025-09-14,Texas Roadhouse,52.0,peers
+2025-09-21,Texas Roadhouse,53.0,peers
+2025-09-28,Texas Roadhouse,53.0,peers
+2025-10-05,Texas Roadhouse,54.0,peers
+2025-10-12,Texas Roadhouse,58.0,peers
+2025-10-19,Texas Roadhouse,58.0,peers
+2025-10-26,Texas Roadhouse,52.0,peers
+2025-11-02,Texas Roadhouse,62.0,peers
+2025-11-09,Texas Roadhouse,78.0,peers
+2025-11-16,Texas Roadhouse,67.0,peers
+2025-11-23,Texas Roadhouse,66.0,peers
+2025-11-30,Texas Roadhouse,57.0,peers
+2025-12-07,Texas Roadhouse,61.0,peers
+2025-12-14,Texas Roadhouse,67.0,peers
+2025-12-21,Texas Roadhouse,86.0,peers
+2025-12-28,Texas Roadhouse,100.0,peers
+2026-01-04,Texas Roadhouse,71.0,peers
+2026-01-11,Texas Roadhouse,68.0,peers
+2026-01-18,Texas Roadhouse,65.0,peers
+2026-01-25,Texas Roadhouse,67.0,peers
+2026-02-01,Texas Roadhouse,68.0,peers
+2026-02-08,Texas Roadhouse,84.0,peers
+2026-02-15,Texas Roadhouse,77.0,peers
+2026-02-22,Texas Roadhouse,72.0,peers
+2026-03-01,Texas Roadhouse,69.0,peers
+2026-03-08,Texas Roadhouse,72.0,peers
+2026-03-15,Texas Roadhouse,68.0,peers
+2026-03-22,Texas Roadhouse,65.0,peers
+2026-03-29,Texas Roadhouse,63.0,peers
+2026-04-05,Texas Roadhouse,69.0,peers
+2026-04-12,Texas Roadhouse,58.0,peers

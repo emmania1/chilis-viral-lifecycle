@@ -1,0 +1,305 @@
+date,term,value,batch
+2020-01-01,Chili's,11,peers
+2020-02-01,Chili's,12,peers
+2020-03-01,Chili's,10,peers
+2020-04-01,Chili's,10,peers
+2020-05-01,Chili's,19,peers
+2020-06-01,Chili's,17,peers
+2020-07-01,Chili's,15,peers
+2020-08-01,Chili's,14,peers
+2020-09-01,Chili's,14,peers
+2020-10-01,Chili's,16,peers
+2020-11-01,Chili's,12,peers
+2020-12-01,Chili's,12,peers
+2021-01-01,Chili's,15,peers
+2021-02-01,Chili's,15,peers
+2021-03-01,Chili's,16,peers
+2021-04-01,Chili's,21,peers
+2021-05-01,Chili's,17,peers
+2021-06-01,Chili's,15,peers
+2021-07-01,Chili's,14,peers
+2021-08-01,Chili's,13,peers
+2021-09-01,Chili's,12,peers
+2021-10-01,Chili's,12,peers
+2021-11-01,Chili's,11,peers
+2021-12-01,Chili's,12,peers
+2022-01-01,Chili's,13,peers
+2022-02-01,Chili's,14,peers
+2022-03-01,Chili's,14,peers
+2022-04-01,Chili's,12,peers
+2022-05-01,Chili's,13,peers
+2022-06-01,Chili's,13,peers
+2022-07-01,Chili's,13,peers
+2022-08-01,Chili's,13,peers
+2022-09-01,Chili's,12,peers
+2022-10-01,Chili's,12,peers
+2022-11-01,Chili's,11,peers
+2022-12-01,Chili's,12,peers
+2023-01-01,Chili's,12,peers
+2023-02-01,Chili's,13,peers
+2023-03-01,Chili's,14,peers
+2023-04-01,Chili's,12,peers
+2023-05-01,Chili's,11,peers
+2023-06-01,Chili's,12,peers
+2023-07-01,Chili's,12,peers
+2023-08-01,Chili's,11,peers
+2023-09-01,Chili's,10,peers
+2023-10-01,Chili's,12,peers
+2023-11-01,Chili's,12,peers
+2023-12-01,Chili's,10,peers
+2024-01-01,Chili's,10,peers
+2024-02-01,Chili's,11,peers
+2024-03-01,Chili's,12,peers
+2024-04-01,Chili's,12,peers
+2024-05-01,Chili's,19,peers
+2024-06-01,Chili's,13,peers
+2024-07-01,Chili's,12,peers
+2024-08-01,Chili's,13,peers
+2024-09-01,Chili's,13,peers
+2024-10-01,Chili's,16,peers
+2024-11-01,Chili's,16,peers
+2024-12-01,Chili's,14,peers
+2025-01-01,Chili's,14,peers
+2025-02-01,Chili's,14,peers
+2025-03-01,Chili's,15,peers
+2025-04-01,Chili's,13,peers
+2025-05-01,Chili's,14,peers
+2025-06-01,Chili's,14,peers
+2025-07-01,Chili's,14,peers
+2025-08-01,Chili's,13,peers
+2025-09-01,Chili's,12,peers
+2025-10-01,Chili's,13,peers
+2025-11-01,Chili's,16,peers
+2025-12-01,Chili's,13,peers
+2026-01-01,Chili's,13,peers
+2026-02-01,Chili's,13,peers
+2026-03-01,Chili's,13,peers
+2026-04-01,Chili's,12,peers
+2020-01-01,Applebee's,17,peers
+2020-02-01,Applebee's,16,peers
+2020-03-01,Applebee's,12,peers
+2020-04-01,Applebee's,9,peers
+2020-05-01,Applebee's,12,peers
+2020-06-01,Applebee's,16,peers
+2020-07-01,Applebee's,19,peers
+2020-08-01,Applebee's,16,peers
+2020-09-01,Applebee's,15,peers
+2020-10-01,Applebee's,19,peers
+2020-11-01,Applebee's,17,peers
+2020-12-01,Applebee's,16,peers
+2021-01-01,Applebee's,18,peers
+2021-02-01,Applebee's,19,peers
+2021-03-01,Applebee's,21,peers
+2021-04-01,Applebee's,22,peers
+2021-05-01,Applebee's,19,peers
+2021-06-01,Applebee's,18,peers
+2021-07-01,Applebee's,18,peers
+2021-08-01,Applebee's,19,peers
+2021-09-01,Applebee's,21,peers
+2021-10-01,Applebee's,17,peers
+2021-11-01,Applebee's,15,peers
+2021-12-01,Applebee's,17,peers
+2022-01-01,Applebee's,17,peers
+2022-02-01,Applebee's,22,peers
+2022-03-01,Applebee's,31,peers
+2022-04-01,Applebee's,30,peers
+2022-05-01,Applebee's,27,peers
+2022-06-01,Applebee's,27,peers
+2022-07-01,Applebee's,29,peers
+2022-08-01,Applebee's,25,peers
+2022-09-01,Applebee's,28,peers
+2022-10-01,Applebee's,28,peers
+2022-11-01,Applebee's,25,peers
+2022-12-01,Applebee's,27,peers
+2023-01-01,Applebee's,31,peers
+2023-02-01,Applebee's,30,peers
+2023-03-01,Applebee's,26,peers
+2023-04-01,Applebee's,24,peers
+2023-05-01,Applebee's,24,peers
+2023-06-01,Applebee's,25,peers
+2023-07-01,Applebee's,24,peers
+2023-08-01,Applebee's,26,peers
+2023-09-01,Applebee's,24,peers
+2023-10-01,Applebee's,33,peers
+2023-11-01,Applebee's,25,peers
+2023-12-01,Applebee's,24,peers
+2024-01-01,Applebee's,28,peers
+2024-02-01,Applebee's,24,peers
+2024-03-01,Applebee's,23,peers
+2024-04-01,Applebee's,21,peers
+2024-05-01,Applebee's,22,peers
+2024-06-01,Applebee's,20,peers
+2024-07-01,Applebee's,20,peers
+2024-08-01,Applebee's,22,peers
+2024-09-01,Applebee's,18,peers
+2024-10-01,Applebee's,21,peers
+2024-11-01,Applebee's,18,peers
+2024-12-01,Applebee's,18,peers
+2025-01-01,Applebee's,16,peers
+2025-02-01,Applebee's,17,peers
+2025-03-01,Applebee's,18,peers
+2025-04-01,Applebee's,18,peers
+2025-05-01,Applebee's,18,peers
+2025-06-01,Applebee's,19,peers
+2025-07-01,Applebee's,17,peers
+2025-08-01,Applebee's,16,peers
+2025-09-01,Applebee's,14,peers
+2025-10-01,Applebee's,15,peers
+2025-11-01,Applebee's,17,peers
+2025-12-01,Applebee's,16,peers
+2026-01-01,Applebee's,18,peers
+2026-02-01,Applebee's,15,peers
+2026-03-01,Applebee's,12,peers
+2026-04-01,Applebee's,11,peers
+2020-01-01,Olive Garden,69,peers
+2020-02-01,Olive Garden,74,peers
+2020-03-01,Olive Garden,65,peers
+2020-04-01,Olive Garden,88,peers
+2020-05-01,Olive Garden,100,peers
+2020-06-01,Olive Garden,76,peers
+2020-07-01,Olive Garden,69,peers
+2020-08-01,Olive Garden,70,peers
+2020-09-01,Olive Garden,63,peers
+2020-10-01,Olive Garden,68,peers
+2020-11-01,Olive Garden,63,peers
+2020-12-01,Olive Garden,75,peers
+2021-01-01,Olive Garden,78,peers
+2021-02-01,Olive Garden,78,peers
+2021-03-01,Olive Garden,72,peers
+2021-04-01,Olive Garden,77,peers
+2021-05-01,Olive Garden,79,peers
+2021-06-01,Olive Garden,67,peers
+2021-07-01,Olive Garden,66,peers
+2021-08-01,Olive Garden,67,peers
+2021-09-01,Olive Garden,61,peers
+2021-10-01,Olive Garden,63,peers
+2021-11-01,Olive Garden,66,peers
+2021-12-01,Olive Garden,75,peers
+2022-01-01,Olive Garden,66,peers
+2022-02-01,Olive Garden,66,peers
+2022-03-01,Olive Garden,57,peers
+2022-04-01,Olive Garden,54,peers
+2022-05-01,Olive Garden,57,peers
+2022-06-01,Olive Garden,49,peers
+2022-07-01,Olive Garden,54,peers
+2022-08-01,Olive Garden,53,peers
+2022-09-01,Olive Garden,50,peers
+2022-10-01,Olive Garden,57,peers
+2022-11-01,Olive Garden,58,peers
+2022-12-01,Olive Garden,65,peers
+2023-01-01,Olive Garden,59,peers
+2023-02-01,Olive Garden,60,peers
+2023-03-01,Olive Garden,54,peers
+2023-04-01,Olive Garden,53,peers
+2023-05-01,Olive Garden,52,peers
+2023-06-01,Olive Garden,51,peers
+2023-07-01,Olive Garden,52,peers
+2023-08-01,Olive Garden,48,peers
+2023-09-01,Olive Garden,53,peers
+2023-10-01,Olive Garden,65,peers
+2023-11-01,Olive Garden,63,peers
+2023-12-01,Olive Garden,61,peers
+2024-01-01,Olive Garden,52,peers
+2024-02-01,Olive Garden,55,peers
+2024-03-01,Olive Garden,52,peers
+2024-04-01,Olive Garden,46,peers
+2024-05-01,Olive Garden,51,peers
+2024-06-01,Olive Garden,50,peers
+2024-07-01,Olive Garden,48,peers
+2024-08-01,Olive Garden,51,peers
+2024-09-01,Olive Garden,54,peers
+2024-10-01,Olive Garden,50,peers
+2024-11-01,Olive Garden,50,peers
+2024-12-01,Olive Garden,53,peers
+2025-01-01,Olive Garden,50,peers
+2025-02-01,Olive Garden,52,peers
+2025-03-01,Olive Garden,49,peers
+2025-04-01,Olive Garden,47,peers
+2025-05-01,Olive Garden,48,peers
+2025-06-01,Olive Garden,45,peers
+2025-07-01,Olive Garden,45,peers
+2025-08-01,Olive Garden,50,peers
+2025-09-01,Olive Garden,51,peers
+2025-10-01,Olive Garden,51,peers
+2025-11-01,Olive Garden,52,peers
+2025-12-01,Olive Garden,54,peers
+2026-01-01,Olive Garden,50,peers
+2026-02-01,Olive Garden,57,peers
+2026-03-01,Olive Garden,54,peers
+2026-04-01,Olive Garden,51,peers
+2020-01-01,Texas Roadhouse,42,peers
+2020-02-01,Texas Roadhouse,46,peers
+2020-03-01,Texas Roadhouse,42,peers
+2020-04-01,Texas Roadhouse,65,peers
+2020-05-01,Texas Roadhouse,61,peers
+2020-06-01,Texas Roadhouse,57,peers
+2020-07-01,Texas Roadhouse,46,peers
+2020-08-01,Texas Roadhouse,44,peers
+2020-09-01,Texas Roadhouse,44,peers
+2020-10-01,Texas Roadhouse,48,peers
+2020-11-01,Texas Roadhouse,46,peers
+2020-12-01,Texas Roadhouse,51,peers
+2021-01-01,Texas Roadhouse,60,peers
+2021-02-01,Texas Roadhouse,65,peers
+2021-03-01,Texas Roadhouse,66,peers
+2021-04-01,Texas Roadhouse,62,peers
+2021-05-01,Texas Roadhouse,66,peers
+2021-06-01,Texas Roadhouse,60,peers
+2021-07-01,Texas Roadhouse,57,peers
+2021-08-01,Texas Roadhouse,52,peers
+2021-09-01,Texas Roadhouse,50,peers
+2021-10-01,Texas Roadhouse,55,peers
+2021-11-01,Texas Roadhouse,56,peers
+2021-12-01,Texas Roadhouse,64,peers
+2022-01-01,Texas Roadhouse,61,peers
+2022-02-01,Texas Roadhouse,63,peers
+2022-03-01,Texas Roadhouse,55,peers
+2022-04-01,Texas Roadhouse,51,peers
+2022-05-01,Texas Roadhouse,52,peers
+2022-06-01,Texas Roadhouse,52,peers
+2022-07-01,Texas Roadhouse,51,peers
+2022-08-01,Texas Roadhouse,47,peers
+2022-09-01,Texas Roadhouse,45,peers
+2022-10-01,Texas Roadhouse,47,peers
+2022-11-01,Texas Roadhouse,49,peers
+2022-12-01,Texas Roadhouse,58,peers
+2023-01-01,Texas Roadhouse,57,peers
+2023-02-01,Texas Roadhouse,59,peers
+2023-03-01,Texas Roadhouse,58,peers
+2023-04-01,Texas Roadhouse,55,peers
+2023-05-01,Texas Roadhouse,56,peers
+2023-06-01,Texas Roadhouse,55,peers
+2023-07-01,Texas Roadhouse,53,peers
+2023-08-01,Texas Roadhouse,47,peers
+2023-09-01,Texas Roadhouse,47,peers
+2023-10-01,Texas Roadhouse,47,peers
+2023-11-01,Texas Roadhouse,59,peers
+2023-12-01,Texas Roadhouse,65,peers
+2024-01-01,Texas Roadhouse,63,peers
+2024-02-01,Texas Roadhouse,70,peers
+2024-03-01,Texas Roadhouse,67,peers
+2024-04-01,Texas Roadhouse,55,peers
+2024-05-01,Texas Roadhouse,61,peers
+2024-06-01,Texas Roadhouse,62,peers
+2024-07-01,Texas Roadhouse,51,peers
+2024-08-01,Texas Roadhouse,51,peers
+2024-09-01,Texas Roadhouse,51,peers
+2024-10-01,Texas Roadhouse,46,peers
+2024-11-01,Texas Roadhouse,55,peers
+2024-12-01,Texas Roadhouse,56,peers
+2025-01-01,Texas Roadhouse,53,peers
+2025-02-01,Texas Roadhouse,54,peers
+2025-03-01,Texas Roadhouse,52,peers
+2025-04-01,Texas Roadhouse,52,peers
+2025-05-01,Texas Roadhouse,54,peers
+2025-06-01,Texas Roadhouse,52,peers
+2025-07-01,Texas Roadhouse,47,peers
+2025-08-01,Texas Roadhouse,50,peers
+2025-09-01,Texas Roadhouse,45,peers
+2025-10-01,Texas Roadhouse,47,peers
+2025-11-01,Texas Roadhouse,58,peers
+2025-12-01,Texas Roadhouse,62,peers
+2026-01-01,Texas Roadhouse,60,peers
+2026-02-01,Texas Roadhouse,62,peers
+2026-03-01,Texas Roadhouse,59,peers
+2026-04-01,Texas Roadhouse,55,peers
